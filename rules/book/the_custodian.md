@@ -1,93 +1,88 @@
 # The Custodian
 
-You present a world under pressure, play its people honestly, and let the players change its course.
+Your job behind the screen is simpler than most rulebooks imply: put a world in motion, play its people as though they have lives of their own, and let the players knock the whole arrangement sideways.
 
-The job is social before it is mechanical: keep the game moving, rule fairly, and make consequences land. When outcomes turn against the characters, keep the players’ fun in view.
+Notice that none of those are maths problems. Running *Hazardry* is a social craft first and a mechanical one second. Keep the pace brisk, play the world straight, make the costs real, and watch whether the people across the table are leaning forward.
 
-## Offer real choices
+## Put a live situation on the table
 
-Prepare a situation that is already in motion and a sense of what the world wants, then let the players surprise you.
+Ideally, you’d often prepare a problem that is already moving, and avoid directing a script the players are expected to recite. Know what the world wants right now, then let the party’s choices bend (or twist) what happens next.
 
-When a player hesitates or asks “what are my options?”, a single instruction is rarely the best answer. Offer instead:
+When players hesitate or ask “what can we do?”, resist steering them down a single corridor. Lay out two to four distinct, workable options, and always leave the door open for *“or anything else that makes sense.”* Give them enough concrete detail in the scene to weigh the risks for themselves.
 
-- 2-4 plausible options, plus an explicit “or anything else that makes sense”, and
-- enough clarity about the scene that they can choose with confidence.
+Above all, make choices matter:
 
-A real choice changes what happens next, so let the story branch.
+- **Real choice:** Do we trade our last winter salt to the rival hunters, raid their cache while they sleep, or offer to share the kill, knowing each path decides who trusts us, who stalks us, and who starves when snow closes the pass?
+- **Fake choice:** Left tunnel, middle tunnel, or right tunnel, when all three lead right back to the same prepared ambush under a fresh coat of paint.
 
-**Real choice:** “Do we bargain with the rival hunters, steal from them, or offer them a share, knowing each choice changes who hates us, who trusts us, and what happens when winter gets worse?”
+Players spot fake forks faster than Custodians expect. Use sparingly! In general, let their choices alter the map and they will do half your creative work for you.
 
-**Fake choice:** “Pick one of three paths through the forest” when all three converge on the same prepared scene, with the same outcome in a different cloak.
+## Show the danger first
 
-## Telegraph danger like the real world does
+The world of *Hazardry* is dangerous and carries no plot armour, yet it is never cruel for sport. Real hazards usually leave signs. Give attentive players clues they can read (fresh claw marks on pine bark, sudden hush in an alehouse when a name is spoken, a rusted wire catching torchlight) so they have a fair chance to think, dodge, or brace. When a hazard strikes after a fair warning, the table respects the sting. When it drops from a clear sky, it feels rigged.
 
-Build encounters from the fiction. The world is dangerous, uneven, and indifferent to plot armour, but it still telegraphs. Give attentive players enough to read the danger (fresh tracks, a sudden silence, a local’s warning) and adapt. A good sting is reality catching up; a bad sting is contrived.
+## Save the dice for moments that matter
 
-## Roll only for stakes
+Rolling for every unlocked cupboard and civil chat drains the air out of a session. Use the d20 only when two things are both true: the outcome is truly in doubt, and something interesting changes depending on which way the die falls.
 
-Hazardry gets worse when everything becomes a roll. Roll only when the outcome is uncertain and it matters, and before anyone rolls, say what is at stake: what success gets and what failure is likely to cost.
+Let ordinary play settle in the fiction:
 
-Most of the time, resolve these without dice:
+- **Talk:** let characters argue, charm, or lie in plain speech; call for a roll only when a single hinge-moment could turn the scene.
+- **Routine work with time to spare:** if there is no danger and they can simply try again, let it succeed.
+- **Sensible teamwork:** three people hauling on one dry rope will get the crate up the bank without a strength check.
 
-- Conversation: let people talk, and roll only when a single moment could change the story.
-- Low-risk tasks with time to try again: let them succeed.
-- Easy group efforts: three people heaving together will usually manage it.
+When a moment *does* need dice, let one roll decide it. Never chop a single daring leap into three little tests for running, jumping, and landing. If the clock is ticking, a dice check could save precious time.
 
-When you do call for a roll, one roll should settle the moment. Avoid a ladder of small rolls.
+### Name the stakes before the roll
 
-## When a roll fails
+Before anyone picks up a die, say plainly what success wins and what failure will cost. *Hazardry* does not bolt a fixed penalty onto every miss (predictable failure quickly goes stale), so choose the cost that belongs to the scene: Pressure ratchets up, time slips away, footing worsens, gear snaps, injury lands, a clock advances, or the situation shifts under their feet.
 
-Hazardry leaves the consequence of failure to the fiction. A fixed sequence of penalties soon becomes predictable, and predictable failure loses its tension.
+Pick that cost *before* the roll as part of the stated stakes. If two consequences fit equally well, name both up front; on a miss, let an open d6 choose between them, or ask the table which rings truest. When failure lands, dress it in vivid detail, never in a surprise extra penalty you forgot to mention.
 
-Common consequences: Pressure rises, time passes or position worsens, resources drain, harm lands, threats escalate, a clock ticks, or the scene changes. Pick the one that best fits the fiction and the moment, and pick it before the roll, as part of the stakes you state.
+## Prep on an index card
 
-When several fit, make the choice openly and fairly:
+You do not need ten pages of backstory to run a memorable evening. You need three things:
 
-- name two plausible consequences, and if the roll fails, let a d6 pick between them, or
-- ask the table which fits the scene best.
+1. **The player characters:** their scores, their gear, and whatever trouble followed them out of last session.
+2. **What is true right now:** the room, the weather, the immediate snag, and what happens in the next minute.
+3. **Opponents with goals:** who wants something here, what they will do to get it, and what happens if the players sit on their hands.
 
-When the failure lands, add detail, not new costs.
+Even a published scenario becomes runnable once you hold the opening beat and those moving forces in your head. Discover the rest alongside the table.
 
-## Keep prep light
+### Rulings on the fly
 
-In practice, you need to know three things:
+Sooner or later a player will try something no paragraph in this book mentions: tipping boiling lard down a stair, pacifying a ghost with a song, or jamming a spear into a mill-wheel. Don’t freeze and hunt for a missing rule. Make a quick, commonsense decision, explain your reason in one sentence (or roll an open die between two plausible outcomes), and keep things going. But stay faithful to that ruling next time it comes up!
 
-- the PCs (their stats and current state),
-- what is true right now (the immediate situation and what is about to happen), and
-- what wants something (one or two forces with simple motives), and what happens if the PCs do nothing.
+## Time passes, and enemies want to live
 
-A written module becomes runnable once you know the next beat and the forces in motion. You can find the rest at the table.
+Give players room to think aloud and hatch plans. Once careful thought curdles into circular stalling at the doorway, let time keep ticking in the fiction without snatching away their choice: advance Pressure or a hidden clock, shift a patrol, let a torch burn down, or turn the weather.
 
-## Rulings when rules are silent
+Play your monsters and villains as living creatures, too. Everyone in a contest wants something. A hungry wolf wants the venison pack more than a spear in its ribs; a hired guard wants his silver and a whole collarbone; a jealous prior wants his secret buried. Very few foes fight to the death unless cornered or fanatical. Play those motives realistically and combat stops being a slow march to zero Stamina; suddenly ambushes, parley, intimidation, and narrow escapes all work the way they ought to.
 
-When the rules leave a question open, make a quick judgement and say why, or roll openly between a couple of plausible outcomes. Whichever you choose, stay consistent with it next time and keep the table moving.
+## Habits to watch out for
 
-## Indecision is still a choice
+Every Custodian develops a few bad reflexes under pressure. Catch yourself if you start:
 
-Give players room to think. Once indecision becomes stalling, treat time as real. Gentle ways to let time pass without taking the choice away:
+- **Over-warning** until “are you sure?” turns into herding the players back onto your favourite path.
+- **Fudging dice** or wrapping the party in invisible cotton wool when a reckless plan goes sour.
+- **Bending the world’s own logic** just to keep the heroes looking heroic.
 
-- the tension fuse quietly burns (Pressure rises, a clock ticks),
-- the world changes (patrols return, rooms repopulate, trouble arrives).
+If you want a heroic game, let players earn it against a world that does not reshape just for them.
 
-## Combat: play motives
+## At the table: the cost of hesitation
 
-Keep combat realistic in one specific sense: everyone in it wants something. Animals want food and safety. People want status, revenge, coin, or survival. Most opponents look for an advantage, and many retreat once the cost stops making sense. Motives keep the world believable and give players more ways to win: driving something off, bargaining, bribing, intimidating, outsmarting, or escaping.
-
-## Red flags
-
-Watch for:
-
-- over-warning, which often turns into railroading,
-- fudging dice or quietly protecting the party with plot armour,
-- sacrificing the world’s logic just to keep the heroes feeling heroic.
-
-If you want a heroic game, let heroism come from brave players facing an indifferent world.
-
-## A vignette: the cost of hesitation
-
-> The party has the map, the torch, and the door half-open.<br>
-> They argue for three minutes about whether to go left or right.<br>
-> The Custodian waits; the torch sputters and stone scrapes in the distance.<br>
-> When the party finally chooses, the Custodian says, “Good. Mark time passing.”<br>
-> Later, when they return to the entry chamber, something is waiting.<br>
-> The players feel the dungeon breathing.
+> The cellar door stands half-ajar, propped on a wedged iron spike. Beyond it, wet limestone drops into blackness.
+>
+> “Left passage had the fresher draught,” says Kit, peering at her smudged chalk map.
+>
+> “Left passage also smelled like wet dogs,” Jo shoots back. “If we go right, we loop round behind the cistern.”
+>
+> “You don’t know it loops! You’re guessing off two paces of rubble!”
+>
+> They go back and forth for three solid minutes while the Custodian sits back and listens. At length the Custodian leans forward and taps the scrap of paper beside the dice tray.
+>
+> “Tallow’s running over your knuckles, Kit. Far back up the way you came, something heavy scrapes across dry stone. Still going right, or left?”
+>
+> They freeze, swap one look, and dive left. “Good,” says the Custodian, marking a tick on the pad behind the screen. “Time’s moving.”
+>
+> Twenty minutes later, when they limp back to the entry stair with a cracked lantern and a sack of tarnished plate, the iron spike has been pulled from the door, and there are fresh wet footprints on the top step.

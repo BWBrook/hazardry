@@ -1,103 +1,97 @@
 # Customisation
 
-Hazardry is deliberately lean. That makes it easy to customise, but also easy to overload.
+*Hazardry* is built like a stripped-down bike frame: light, simple to mend with a spanner, and easy to modify. That lightness is also its one fragility. Weld twenty pounds of extra iron onto a frame built for speed and you will wonder where the handling went.
 
-The right addition sharpens a genre, strengthens a tone, or adds a new kind of tension. The wrong one adds drag.
+Keep one workshop rule taped above the bench:
 
-A simple test helps:
+> A new rule belongs in the game only if it creates a real decision or moves the story forward.
 
-> A rule earns its place by creating a decision or generating momentum.
+Everything else is dead weight.
 
 ## Skins are optional
 
-The core alone is a complete game, with five generic attributes (Luck among them), Stamina, and Pressure. Your campaign can discover its own voice as you play.
+The bare core rules already run a complete campaign: five plain attributes (Luck among them), Stamina, and a 0–5 Pressure track. Plenty of tables can start right there and let their setting grow out of play.
 
-A skin is a framing layer: it translates the core into a genre and leaves the resolution engine alone. It can:
+A **skin** is a coat of genre paint plus a handful of bespoke tools, laid across the core without disturbing the engine underneath. A skin can:
 
-- rename the five attributes, and decide which one is Luck,
-- rename Pressure and describe what a crisis looks like,
-- set the flavour of recovery,
-- add one or two procedures the genre needs.
+- rename the five attributes and name which one serves as Luck,
+- give Pressure a setting-specific name and describe what blows when it hits 5,
+- colour how recovery and Luck refreshes work in that world, and
+- add a few tight procedures that make the genre feel like itself.
 
-## What to protect
+## Keep the frame intact
 
-If you want your custom work to still feel like Hazardry, keep these intact:
+Hack freely at your own table; it is your book now. Still, if you want your custom work to keep *Hazardry*’s pace and snap, leave these six fundamentals untouched:
 
-- Resolution stays d20 roll-under, and margin matters.
-- The chassis is still five attributes (Luck doubling as a token pool), Stamina, and Pressure (0-5).
-- Character creation uses the core ledger: the same baselines, ranges, build-point prices, 8-point refund cap, and 2-point tag. A skin picks the starting budget and any free grants.
-- Pressure is a short fuse: when it reaches 5, a crisis hits, then the track resets to 0.
-- Advantage and Disadvantage remain the main way fictional positioning changes the odds; additive modifiers stay exceptional.
-- Reach for the existing d20 tools before adding another dice type.
+- **One roll-under d20 where margin works.** Higher stat means better odds; margin settles contests and drives blows through armour.
+- **The core chassis.** Five attributes (Luck doubling as the spendable token pool), Stamina, and a 0–5 Pressure fuse.
+- **One creation ledger.** Baselines 10 and 5, lifetime ranges 6–16 and 3–9, build-point costs (+2 at or above baseline, +1 below), the 8-point refund cap, and 2-point tags. A skin chooses the starting budget and any free grants, then leaves the ledger alone.
+- **Pressure as a short fuse.** Hit 5, suffer a crisis, reset to 0.
+- **Positioning over arithmetic.** Advantage and Disadvantage carry situational weight; flat numeric bonuses stay rare.
+- **Work the d20 first.** Reach for the tools already on the table before bringing in extra dice types.
 
-You can bend these at your private table, of course. Bend too many and you are designing a new system.
+Bend one of these and you have a lively house rule. Bend four and you are designing a new game, which is grand fun in its own right, so long as you know which bench you are standing at.
 
-## The minimum a skin should define
+## The five things a skin needs
 
-If you write a new skin, make it runnable by a newcomer to the genre. It should answer:
+If you write a new skin for your table or to share, aim to make it runnable by someone who knows *Hazardry* but has never played this genre before. Five answers get you there:
 
-- **What stories is this for?** One paragraph is enough; scope prevents drift.
-- **The five attributes** (keys, names, and what each covers), including which one is Luck.
-- **What Pressure is called here**, what it means, what a crisis looks like, and whether each character keeps their own track (the default is one for the party).
-- **How recovery tends to work** in this genre (especially Luck refresh).
-- **What special procedures apply**, written in core terms: when to roll, what changes, and what cost ticks.
+1. **What kind of stories live here?** One clear paragraph to set the table’s instincts and keep the genre from drifting.
+2. **The five attributes.** Each gets a three-letter key, a name, and a plain line on what it covers (never a skill list), plus a clear label naming which stat is Luck.
+3. **What Pressure is called and how its screw turns.** Name the 0–5 track, explain what pushes it up and what clears it, sketch what a crisis looks like, and say whether each character keeps a personal track (by default, the whole party shares one).
+4. **How recovery feels.** What a short rest looks like here, and what brings Luck back.
+5. **Any special procedures.** State them in core terms: when it triggers, what you roll, what changes on a hit or a miss, and what cost ticks.
 
-If you do those five things cleanly, the rest is optional.
+Cover those five well and everything else (gear lists, monster seeds, flavour tables) is seasoning.
 
-## Safe ways to add texture
+## Effective ways to customise a setting
 
-To make your skin distinct while keeping it simple, start here:
+The skins in this book span the range from *Clanfire*’s light touch to *Twilight of the Northlands*’ travel and stance machinery. Most of what makes them feel different on the night comes from small, light moves:
 
-- Rename core terms so they match the genre's instincts.
-- Declare typical costs in fiction: "magic usually costs Pressure", "gunfights spike Pressure quickly".
-- Add story-facing clocks for long tension (patrols, storms, suspicion) when it helps.
-- Give concrete examples of Advantage and Disadvantage in the genre (home turf, ritual prep, cover).
-- Add gear and NPCs with the existing numbers: edge and soak for gear, a tier and Stamina for each NPC.
+- **Rename the dials.** Calling Pressure *Sin* in a medieval abbey or *Heat* under a Martian dome shifts how players think before you add a single rule.
+- **Declare what usually costs.** *“Sorcery always risks Doom.”* *“Firing a gun in a public corridor adds Heat.”* One sentence sets a genre’s moral economy.
+- **Run story clocks.** Long-term tension (a closing blizzard, a sheriff’s inquiry, an oxygen leak) belongs on a 4–8 tick clock rather than a new subsystem.
+- **Name classic Advantage and Disadvantage moments.** Show the Custodian what clever prep looks like here: home turf, salt circles, high ground, a forged transit pass.
+- **Stock the shelves with core numbers.** Weapons use edge, armour uses soak, and NPCs use the Almanac’s tier score, Stamina, and a single memorable hook.
 
-The skins in this book show the range: light overlays at one end, heavier genre modules at the other.
+## Where custom rules go wrong
 
-## Red flags
+Watch for five traps that bog a light game down:
 
-These are the moves that tend to bloat the game or distort the feel:
+- **Mandatory busywork rolls** on every mile of travel or every conversation, whether or not anything real is at stake.
+- **Modifier creep**, where small situational +1s and -2s pile up until they shove Advantage and Disadvantage off the table.
+- **Accidental skill lists**, where helpful examples harden into rigid prescriptions (*“always roll X for Y”*) and players start shopping from a menu instead of describing what they do.
+- **Shadow-Pressure**, bolting on a second universal 0–5 meta-track that fires in every scene without flagging it clearly as an optional module.
+- **Unannounced taxes**, where even a plain success charges a cost the skin’s rules didn’t warn the player about.
 
-- The skin calls for a roll during every journey or interaction, regardless of stakes and uncertainty.
-- Situational bonuses accumulate until they displace fictional positioning and Advantage/Disadvantage.
-- A well-meant skill list becomes prescriptive ("always roll X for Y"), and suddenly the character sheet is a menu.
-- You add a second universal meta-track that behaves like Pressure in every scene, unless it is clearly optional.
-- Success costs something by default, and the skin never says so.
+## Shaping tags
 
-## Tags
+Tags are already in the core book (*Adventurer’s Manual* 2.6): a short named niche for 2 build points that grants Advantage when the fiction squarely fits. A skin can dress them up without changing the price:
 
-Tags are a core rule (Adventurer's Manual 2.6): a named niche, 2 build points, Advantage when the fiction squarely fits. A skin can shape them without changing the price:
+- offer a genre menu (*Streetwise*, *Bone-Singer*, *Salvage Rat*),
+- attach an activation cost (1 Luck token or +1 Pressure) and call them **knacks**, letting them do something more specific than simple Advantage,
+- widen one into an **Expertise** naming a single stat’s specialty, or
+- grant one free at creation if the genre calls for seasoned leads, stated plainly in one sentence.
 
-- name a menu that fits the genre (*Streetwise*, *Bone-Singer*, *Salvage Rat*),
-- attach a cost per use and call them knacks (spend a Luck token or mark Pressure), which lets a knack do something sharper than Advantage,
-- call a broad one an Expertise (one stat's specialty),
-- grant one free at creation if the genre wants competent heroes, and say so plainly.
+Keep every tag concrete and bounded. *Streetwise* helps with dock-bosses and crooked fences, not with polite small talk at a dinner party. *Bone-Singer* steadies a nervous beast only if the character actually lifts their voice in the scene.
 
-Keep tags narrow and contextual. *Streetwise* helps with dock-bosses, not with every conversation. *Bone-Singer* calms beasts only if the chant is voiced in the fiction.
+## Splicing two skins
 
-## Mixing skins cleanly
+Want monastic murder-mystery on a rusting Martian colony, or sword-and-sorcery aboard a mortgaged free trader? Take one skin as the skeleton and borrow flavour from the others:
 
-If you want to borrow rules from multiple skins, use one skin as the foundation and treat everything else as seasoning.
+1. **Choose one set of five attributes.** That is the common language your table speaks.
+2. **Choose one Pressure track.** One short fuse sets the campaign’s rhythm.
+3. **Pick at most one extra resource pool** if several skins offer them.
+4. **Translate everything else into your chosen skin’s terms**, renaming costs and triggers so the table never juggles two dictionaries.
 
-1. Pick one attribute set. That is the language your table speaks.
-2. Pick one Pressure track. That is the fuse that gives the campaign its rhythm.
-3. If multiple skins add extra resources, choose one.
-4. Remap everything else onto your chosen core: rename where needed, and reframe costs so they make sense.
+## The index-card test
 
-## The 8-12 line test
-
-Keep new procedures small enough to remember: you should be able to state the rule clearly in 8-12 lines.
-
-A good Hazardry procedure usually has this structure:
+A good *Hazardry* procedure fits in eight to twelve lines: short enough to scribble on an index card and read in ten seconds at the table. Almost every sound procedure answers five questions in order:
 
 - when it triggers,
 - what you roll,
 - what success changes,
-- what failure changes,
-- and what cost ticks, if any.
+- what failure changes, and
+- what cost ticks, if any.
 
-If a new subsystem pulls you toward new dice, nested tables, or a page of edge cases, step back and ask two questions: what decision is this meant to create, and what momentum is it meant to generate?
-
-If you can answer both, keep it.
+If a new subsystem starts demanding extra polyhedral dice, nested lookup tables, or half a page of edge cases, pause and ask the shop question again: *what decision does this put in a player’s hands, and what momentum does it add to the night?* If you have a straight answer to both, weld it on and playtest it. If not, leave it in the drawer.
