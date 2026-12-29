@@ -1,192 +1,196 @@
 # Custodian Craft
 
-The Almanac tells you what a Custodian does. This chapter shows you what it looks like on a real evening, with real people, snacks going stale and someone’s phone face down by the dice.
+The *Almanac* tells you what a Custodian does. This chapter shows what it looks like on a real evening of play, with friends round a table, snacks going stale, and someone’s phone face down beside the dice.
 
-We’ll follow four tables:
+We will follow four tables:
 
-- **William** runs Service Duct Blues for three friends from work on Thursday nights, and he has been at it for a couple of months.
-- **Alex** has run Candlelight Dungeons for years and still gets things wrong, which is part of why her players trust her.
-- **Kat** runs the core game, a salvage crew picking over the Glass at Ferrous Gap.
-- **Eddy** is running his first ever game, Twilight of the Northlands, for his sister and two of her friends.
+- **William** runs *Service Duct Blues* for three friends on Thursday nights, and has been behind the screen for a couple of months.
+- **Alex** has run *Torchlit Dungeons* for years and still makes mistakes, which is part of why her players trust her.
+- **Kat** runs the core game with a salvage crew picking over the Glass at Ferrous Gap.
+- **Eddy** is running his first ever game, *Twilight of the Northlands*, for his sister Hannah and two of her friends.
 
-You’ll see moments that sing and moments that fall flat. The flat ones are worth as much. Every Custodian has them, and the good ones notice.
+You will see moments that catch fire and moments that fall flat. The flat ones teach just as much. Every Custodian hits them; the good ones spot why and adjust.
 
 ## Start in the middle
 
-William’s first session opens like this. Nobody has a drink in hand yet when he says:
+William’s first session opens before anyone has even poured a drink.
 
-“A coolant pulse slams down the crawl-tube. Behind a half-sealed hatch there’s a petty officer slumped against the wall, and the hatch has a red counter on it: ninety seconds. The next pulse is thirty seconds out. You could force the hatch, a Muscle test, but if it fails the pulse catches you. You could try to talk him awake through the gap. Or there’s the override fob on your belt. It works every time, but it’s logged, and that’s a point of Stress whatever happens. Or something else. Who’s moving?”
+“A coolant pulse slams down the crawl-tube,” he says, leaning over his notes. “Behind a half-sealed hatch there’s a petty officer slumped against the bulkhead, and the hatch counter reads ninety seconds. Next pulse is thirty seconds out. You can haul the hatch open, a Muscle test, though if you miss the pulse catches you. You can try to talk him awake through the gap. Or you’ve got the override fob on your belt: works straight away, no roll, though the log flags it and that’s a point of Stress either way. Or try something else. Who goes first?”
 
-Sam is already leaning forward. Dee says “fob” before William has finished, then stops herself: “No, wait, that’s Stress.” David is reaching for the dice. There’s no small talk to get through and no shopping list. The game has started, and everyone knows what’s at stake and how long they have.
+Sam is already leaning in. Dee blurts “fob” before catching herself: “No, wait, that’s Stress.” David is reaching for his d20. 
 
-Compare William’s second campaign, a few months later, which opens with the crew in a station bar comparing gear. It’s pleasant enough. Two hours in, the table has made one roll. Nobody is bored exactly, but nobody is leaning forward either. Next session she opens on an alarm, and the difference is immediate.
+No awkward tavern warm-up, no twenty-minute gear shopping. The scene is already moving, everyone knows what is at risk, and everyone can see the clock.
 
-A good opening doesn’t need a fight. It needs something already happening, something the characters care about, and a reason to act now. If the players finished last week by agreeing a careful plan, open in the middle of the plan going slightly wrong. Make sure the urgency is real, though. Alex once opened on a shout of “pin the brace!” from the dark, and it turned out to be some salvagers going about their work, in no danger at all. His players remembered that. The next time somebody shouted, they finished their snacks first.
+Compare William’s second campaign a few months later, which opens in a station bar while the crew compare toolkits. Pleasant enough, yet two hours in they have rolled once. Nobody is exactly bored, yet nobody is sitting on the edge of their chair either. The next week he opens straight on a klaxon, and the table wakes up in ten seconds.
 
-## Say what’s at stake before the dice
+A strong opening doesn't always need gunfire or blades. But it does need something happening: an event already in motion, something the characters care about, and a reason to act now. If the party ended last week having agreed on a careful plan, start right in the middle of that plan hitting its first snag. Make sure the danger is real, though. 
 
-Three sessions in, William’s crew have proof that the engineering chief has been covering up a scalding accident. In a corridor outside sickbay, the chief catches Imre’s sleeve. Sam plays Imre.
+Alex once opened a delve on a shout of “pin the brace!” from the dark, only for the voices to belong to ordinary salvagers hauling a beam in no peril at all. Her players remembered that. Next time someone yelled from a tunnel, they finished their packet of chips first.
 
-“He keeps his voice low,” says William. “‘This ends three careers, including mine. Give me until morning. Keep the audit trail to yourselves tonight, and I’ll put you both on the Tessaly roster.’ That’s the posting you’ve wanted all campaign, Sam. So here’s where you stand. You can take the deal. It’s a deal struck in a corridor and kept from the Captain, so that’s a point of Stress, whether it works out or not. You can say no, with no roll, and he goes cold on you. Or you can push back: offer to stand beside him while he tells the Captain himself, tonight. That’s a Harmony test. If it works, he agrees to report within the hour. If it fails, he gets to the Captain first with his own version, and blames you. There’s nothing hidden in that third one, so it costs no Stress.”
+## Name the stakes before the dice
 
-Sam looks at Dee, who shrugs: your call. David mutters, “Don’t take the roster for my sake.”
+Three sessions in, William’s crew have caught the engineering chief covering up a scalding accident. Outside sickbay, the chief catches Imre’s sleeve. Sam plays Imre.
 
-“The third one,” Sam says. “I’ll walk him there myself.”
+“He keeps his voice down,” William says. “‘This ends three careers, mine included. Hold the audit log till morning, and I’ll put you both on the Tessaly roster.’”
 
-He rolls a 6 under his 12. The chief’s hand stops shaking. “Within the hour,” he says. “In my own words.”
+David mutters across the table, “Don’t take the roster for my sake.”
 
-What William did there is the most important habit in this chapter. Before anyone touched a die, Sam knew what each choice would cost and what it might win. So when he chose, he chose for real, and when the dice landed, nobody argued.
+Sam glances at Dee, then back at William. “What happens if I just tell him no? Or what if I tell him I’ll walk him up to the Captain’s office myself, right now, so he can own up?”
 
-Here’s the same moment done badly, at Eddy’s table. His sister Hannah wants her character to cross a frozen ford. Eddy says, “Roll Nimbleness.” She rolls a 17 and misses. Eddy thinks for a moment, then says, “You go through the ice. That’s 2 damage, and you lose your pack.”
+William nods. “Taking his deal is off-book and kept from the Captain, so that’s +1 Stress straight away, no roll. Turning him down flat costs no roll either, and he goes cold on you. Pushing back to walk him up there tonight is a Harmony test. Succeed, and he agrees to report within the hour. Fail, and he reaches the Captain first with his own version and pins the cover-up on you! Nothing hidden in that third path though, so it costs no Stress.”
 
-“You didn’t say I could lose the pack!”
+Sam picks up his die. “I’ll walk him there myself.” He rolls a 6 under his 12. The chief’s hand stops shaking. “Within the hour,” the chief says. “In my own words.”
 
-She’s right. The pack might be a fine consequence, but she had no chance to weigh it. She might have taken her pack off first, or crossed somewhere else. Stakes that turn up after the dice feel like a trap, however fair they are. Say them first, briefly, as part of the offer: what success gets, and what failure costs.
+That small exchange is the single best habit a Custodian can build. Before Sam rolled, he knew what every path cost and what it stood to win. When he chose, he chose with his eyes open, and when the die landed, nobody questioned the result.
 
-One more refinement. When you name a cost, say whether it comes from the roll itself or from refusing an offer. “If you fail, the pulse catches you” is different from “if you turn him down, he goes cold”. Players need to know whether a cleverer approach could still save them.
+Now look at the same moment gone sideways at Eddy’s table. His sister Hannah wants her character to wade a half-frozen ford. Eddy simply says, “Roll Nimbleness.” She rolls a 17 and misses. Eddy pauses, then says, “The ice gives. Take 2 damage, and your pack gets swept downstream.”
 
-## Not everything needs a roll
+“You didn’t say I could lose my pack!”
 
-Once the hatch on William’s ship is open and the pulse has passed, Dee asks, “Do I need to roll to drag him out?”
+She has a point. Losing the pack is a fair river hazard, yet she never had a chance to weigh it up. She might have lashed it to a rope, passed it across first, or looked for a shallower crossing. Stakes that appear *after* the roll can feel like a trap, no matter how logical they sound. So, state what success wins and what failure costs first, briefly, while the player can still think.
 
-“No,” says William. “Nobody’s racing the seal any more. You haul him out, and he’s heavy, and he smells of coolant.”
+One small refinement helps here too: make clear whether a consequence comes from failing the roll or from turning down an offer. “If you miss, the pulse catches you” is different from “if you refuse him, he goes cold.” Players need to know what a cleverer plan could actually avoid.
 
-That’s the right call, and it’s quick. A roll is for a moment that’s uncertain and matters. When the danger has passed, or failure would just mean trying again, let the character do it. In Alex’s dungeon, Ade wants to copy an inscription from a ledge using a mirror and a lantern. It takes a turn and no roll, because nothing bad happens if he gets a letter wrong. A friendly witness will tell you what she saw without anyone throwing dice.
+## Skip the rolls that decide nothing
 
-The trap at the other end is generosity. A finale that resolves without a roll can be exactly right, if the players have gathered so much evidence that there’s no real doubt left. Just check you aren’t sparing them a risk the story promised them.
+Once William’s crew wrench the hatch open and the coolant surge passes, Dee asks, “Do I need to roll to drag him clear?”
 
-## Let the players choose
+“No,” William says. “Nobody’s racing the seal any more. You haul him out; he’s dead weight and reeks of coolant.”
 
-This is where new Custodians stumble most, usually by trying to be helpful.
+Quick, decisive, right. Save the d20 for moments where the outcome is in doubt and matters. Once the peril has passed, or when failing would only mean trying again, let the character succeed. In Alex’s dungeon, Ade wants to copy a carved verse from a narrow ledge using a mirror and a lantern. It costs a turn of torchlight and no roll, because misreading a letter brings no real danger. A friendly innkeeper answers straightforward questions without anyone touching dice.
 
-Alex’s party is at an underground sluice. Water is pouring through, and they need to pull a lever on the far side of the channel to close it. Kit’s character, Mara, wants to wade across tied to a rope. Jo’s character, Sera, wants to throw a loop of rope over the lever from where they stand. Both say so at once.
+Watch the opposite mistake too: being too generous at the climax. Ending a mystery without a roll can be wonderful if the party has gathered so much proof that no real doubt remains. Just check you are not waving away a final risk the story promised them.
 
-“Both of those could work,” says Alex, “and they’d each have their own risks. Mara, wading is a Strength test, and if it fails you’re dragged back to the landing, unhurt but soaked. Sera, the throw is Dexterity, and if you miss the rope fouls on the grate and costs you a turn to free. But there’s one rope. It can’t be a tether and a lasso at the same moment. So who goes first? You two can agree, or pick another plan, or if you both like, I’ll roll a die between you. And the water’s not rising while you sort it out.”
+## Keep the choices with the players
 
-Kit laughs. “Go on, Jo, have your lasso.” Sera makes her throw, and nobody feels hard done by.
+New Custodians stumble here most often out of kindness, trying to keep things moving by tidying up for the group.
 
-Now Eddy, the same week, with three players who all want to guide the party through a fen. He looks at their sheets, sees that Corwen has the best Wisdom, and says, “Two of you said Corwen, so Corwen leads.” It’s quick. But Hannah never said Corwen, and she spends the rest of the scene a little quieter. When choices collide, say so and let the players settle it. Never quietly pick the roller yourself, by the best odds or by a show of hands nobody asked for.
+Alex’s delvers stand beside a flooded sluice. Water roars through the channel, and they need to throw a rusted lever on the far ledge. Kit’s character Mara offers to tie a rope round her waist and wade across. At the same moment, Joe’s character Serak wants to coil the rope and lasso the lever from dry stone.
 
-The same instinct shows up with Luck. Later that night, Hannah’s character Merewen tries to talk a suspicious watchman round. She needs 11 and rolls 18. She has 10 Hope tokens. Eddy thinks, seven tokens is far too many, she won’t want that, and moves on: “He doesn’t believe you.” Then, because the scene feels stuck, he lets Corwen try the same argument and roll again. Corwen succeeds.
+“Both plans could work,” Alex says, “and each carries its own snag. Mara, wading is a Strength test; miss, and the current drags you back to the landing, bruised and drenched. Serak, throwing a loop is Dexterity; miss, and the line snags on the grate, costing a turn to clear. Trouble is, you only have one rope. It can’t be a tether and a lasso at once. Who goes first? Work it out between you, try another trick, or if you both want, I’ll roll a die for it. The water won’t rise while you decide.”
 
-Afterwards Hannah says, gently, “I’d have paid the seven, you know.” And the second roll took away her failure, because it was the same argument from a different mouth. Here’s the fix:
+Kit grins. “Go on, Joe, have your throw.” Serak makes the cast, and both players stay invested.
 
-- **Offer every spend that changes the result, however expensive,** and give the exact price. Whether it’s worth it is the player’s call.
-- **Agree who’s speaking before the roll.** Once that roll is made, it stands. Someone else gets a go only if something has really changed: new leverage, a new approach, a new moment.
+Contrast Eddy that same week, when three players all volunteer to guide the company through a dark fen. Eddy glances at their sheets, spots that Corwen holds the highest Wisdom, and says, “Two of you mentioned Corwen, so Corwen leads.” Fast, except Hannah never agreed to Corwen, and she sits back for the next twenty minutes. Whenever player plans collide, point out the clash and let the table sort it out. Never pick the roller yourself by best odds or by a casual show of hands nobody asked for.
 
-Two smaller courtesies round this out:
+The same slip creeps in with Luck. Later that night, Hannah’s character Merewen tries to talk a suspicious gate-warden round. She needs 11 and rolls 18, holding 10 Hope tokens. Eddy assumes seven tokens is far too steep, skips the offer, and moves on: “He isn’t buying it.” Then, worried the scene has stalled, he lets Corwen step up, make the same pitch, and roll again. Corwen passes.
 
-- **If the players think better of an action before it happens, it didn’t happen.** Eddy’s players start to lean on a nervous innkeeper, then decide against it. Later Eddy realises he’d quietly moved his villain’s plans along because of the leaning that never happened. Time spent is spent, but the action’s consequences don’t land.
-- **Never speak for a player’s character.** Not even “she says no”. Ask.
+After the session Hannah says, mildly, “I’d have spent the seven, you know.” Worse, the second roll erased her failure because it was the exact same argument in a different voice. Two habits cure both slips:
 
-## The world moves when you’re not looking
+- **Offer every legal spend that changes the outcome, however expensive,** naming the exact cost. Whether it is worth paying is a decision that belongs solely to the player.
+- **Agree who is taking the roll before the die drops.** Once that roll settles, it stands. Another hero only gets a fresh roll if something real has changed: new leverage, a different angle, or a new situation.
 
-On Kat’s table, the salvage crew have refused an offer from a rival boss’s outrider. The outrider rides back up the ridge.
+Two smaller table courtesies belong beside these:
 
-“Within a few minutes,” says Kat, “the mule bells along the ridge start up faster. A rider peels off the skyline and disappears behind it.”
+- **If players pull back before committing, the action never happened.** Eddy’s group starts to lean on a frightened innkeeper, then changes its mind and leaves him alone. Half an hour later Eddy realises he ticked his villain’s alert clock for an intimidation that never took place. Time already spent stays spent; consequences of an abandoned move do not land.
+- **Never speak for a player’s character.** Not even a quick “she says no.” Ask the player.
 
-Ollie says, “That’s not good, is it?”
+## Let the world move off-screen
 
-“You tell me.”
+At Kat’s table, the salvage crew turn down a rival boss’s outrider, who wheels his mount and trots back up the ridge.
 
-An hour of game time later, a dust devil tears across the flats. In its wake the crew can see two plumes of dust on the ridge, running ahead of them towards the cellar they’re making for. The bells are much nearer.
+“A few minutes later,” Kat says, “the mule bells along the crest pick up speed. One rider peels off the skyline and drops out of sight.”
 
-Kat has a clock in her notes, counting down to when the rival crew reaches the cellar. She never shows it. The players never learn its number, but they know exactly what it means, and the table goes quiet in a good way. Signs do work that numbers can’t. Mule bells, a rider on the skyline, a lantern sputtering, stone scraping somewhere below: give the players those, and they’ll feel the clock without seeing it.
+Zach looks up from his sheet. “That’s not good, is it?”
 
-Eddy learns this the hard way. Mid-session he says, “The Watch has reached its fourth sign,” and his players immediately start doing arithmetic instead of worrying. If you hear yourself say a number for something hidden, describe the fourth sign instead.
+“You tell me,” Kat says.
 
-One more thing about clocks. If one is about to fill, make sure the players have had at least one real chance to do something about it. William once let a hidden clock run out before her crew had any way to interrupt it. Nothing was wrong with the clock. It just felt like a rug pulled out.
+An hour of travel later, a dust devil whips across the salt flats. As it clears, two plumes of dust race along the ridge ahead of them, cutting toward the cellar they planned to raid. The bells sound much nearer.
 
-## Pressure is a fuse, not a fine
+Kat has a hidden clock behind her screen counting down to the rivals reaching the cellar. She never shows the ticks or reads a number aloud, yet the whole table goes still and starts checking ammunition. Signs do work that bare numbers cannot. Mule bells, a rider on the skyline, a sputtering wick, stone scraping down a side passage: give players those details and they will feel the countdown without seeing a tally.
 
-By his third session, Eddy has found his feet. His company comes down into a drowned barrow where the dead lie in rows along the steps.
+Eddy discovers this the hard way. Mid-session he slips and says, “The Watch has reached its fourth mark,” and his table immediately starts doing arithmetic instead of worrying about the lantern light on the ridge. If you catch yourself about to read a hidden clock’s number aloud, describe its latest sign instead.
 
-“Looking at them properly,” he says, “will get under your skin. That’s a point of Dread for anyone who looks. And the singing starts again at the next bell.”
+One rule of fairness goes with hidden clocks: before a clock fills and springs its trap, make sure the players have had at least one real chance to spot the signs and do something about it. William once let a hidden reactor clock hit its final tick before his crew had any window to intervene. Nothing was broken on paper, yet it felt like a rug pulled out from underfoot.
 
-Hannah grins. “Merewen stops her ears and keeps her eyes on the stairs.”
+## Pressure acts like a fuse
 
-She pays nothing, and that’s fine. Eddy told them the price before they chose, and they found a way round. That’s the system working.
+By his third evening behind the screen, Eddy is finding his stride. His company descends into a flooded barrow where the dead lie along the stone steps.
 
-But watch your players over a few sessions, and you may notice they get very good at never paying Pressure. They camp instead of pressing on. They spend Luck instead of taking Pressure, and take the long way every time it’s free. If the fuse never burns, look at your situation before you blame the dice. When the only way forward has a price on it, and the players get to choose how they pay, Pressure does its job: the tension rises because they chose to push.
+“Looking closely at their faces,” Eddy says, “will get under your skin. That’s a point of Dread for anyone who looks. And the chanting from below starts up again at the next bell.”
 
-**When the fuse reaches 5, something has to change.** On Kat’s table, the crew are out in the open as the hour ends, with the rivals still in sight. That’s a point of Pressure, and it tips the track to 5.
+Hannah grins. “Merewen blocks her ears and keeps her eyes fixed on her boots.”
 
-“A dust devil hits the lead walker first,” Kat says. “Ollie, that’s Cass. It tears the coiled rope out of your hands and flings it away across the Glass. Grit scours your eyes. Until you can rinse them out at a rest, anything that depends on seeing is at Disadvantage. Pressure goes back to 0.”
+She pays nothing, and Eddy smiles and moves on. He put the price on the table before she chose, and she found a smart way past. That is the system working as intended.
 
-Ollie groans and laughs at once, which is the right reaction. The crisis has a target, a reason (Cass was out in front), and a consequence that will matter for the rest of the night.
+Over a few sessions, though, watch what resourceful players do: they get remarkably good at dodging Pressure. They camp early instead of pushing on, burn Luck rather than take a tick, and take the long detour whenever it is free. If the fuse never climbs, look at your situations before blaming the rules. When the main road forward carries an explicit price, and the players choose *how* they pay it, Pressure climbs because they decided the prize was worth pushing for.
 
-Alex, on a tired evening, once narrated a crisis as a character “stumbling, but no harm done”. Everyone noticed. A crisis that changes nothing teaches the table that 5 is nothing to fear.
+**When the fuse hits 5, something has to change.** At Kat’s table, the salvage crew are still caught in the open when the hour runs out, rival riders closing fast. That costs a point of Pressure, tipping the track to 5.
 
-Describe a crisis in words that match what it does. Alex’s cramp crisis left a character unable to run. He described it as her hand seizing around a rope, and both players assumed she’d fumble her next climb. Say what the effect is, plainly, once the colour is done.
+“A dust devil slams into the point walker first,” Kat says. “Zach, that’s Cass. It rips your coiled rope straight out of your hands and whips it away across the Glass. Fine grit scours your eyes. Until you can wash them out at a rest, every roll that relies on sight takes Disadvantage. Pressure resets to zero.”
 
-## People want things
+Zach groans and laughs at the same time, the exact reaction you want. The crisis has a clear target, a fictional reason (Cass led the line), and a mark that matters for the rest of the chapter.
 
-Kat’s rival boss is called Redd. He wants a fair price, not a fight. He is slow and courteous, and he has a proverb for everything. When Femi’s character offers eight doses of medicine for a disputed salvage claim, Redd hooks his thumbs in his belt and says:
+Compare a tired evening when Alex rushed a crisis as a delver “tripping over a flagstone, no real harm done.” Everyone at the table noticed. A toothless crisis teaches players that hitting 5 is just a free reset. It should always have consequences.
 
-“Proverb says: the jar that cracks first is the one nobody oiled. Eight doses for a paper is a kind offer, friend. Not kind enough.”
+Match your narration to the actual mechanical effect, too. Once, Alex rolled a cramp crisis that stopped a character running, and described it as her hand locking stiff round a climbing rope. Both players naturally assumed she would have Disadvantage on her next climb until Alex cleared it up ten minutes later. Enjoy the colour, then state the rule plainly.
 
-Femi laughs out loud. Then he starts thinking about what Redd might actually take. Redd’s manner has told the table what currency he deals in.
+## Give people wants, and guard their secrets
 
-Give each important character three things: what they want, how they come across, and one line they won’t cross. Keep the line to yourself, and let the players find it by watching. In Alex’s game, a salvager who came for a bronze bell’s copper refuses to pull its chain while anyone is beneath it. “I’m not doing that with someone under it,” she says flatly, and the standoff becomes a negotiation.
+Kat’s rival salvage boss, Redd, wants a decent margin rather than a shootout. He speaks slowly, minds his manners, and keeps a proverb ready for every haggle. When Femi’s character offers eight doses of medicine for a disputed claim paper, Redd hooks his thumbs in his belt.
 
-In another of his dungeons, a ghoul hunched over a broken coffin wants only tales of grief. Wen, the quietest player at the table, kneels her character down and tells it, in her own words, about a saint who sat in the barrow every night counting the names of the dead, and died with one name still missing. The table goes silent. Alex doesn’t ask for a roll. The ghoul thanks her and steps aside. People remember that one for years.
+“Old saying,” Redd murmurs: “the jar that cracks first is the one nobody oiled. Eight doses for a clean paper is a fair offer, friend. Not fair enough though...”
 
-The easiest place to slip with characters is the helpful recap. Kat, summing up a long scene, says, “And Wren will never take more than she’s owed.” Wren never said that. She’d said her father’s share should come to her, which is a different thing. Later, Grace builds a plan on Kat’s line, and Kat has to unpick it.
+Femi laughs aloud, then leans in to work out what else Redd might actually take. Two lines of speech have told the table what currency this man deals in.
 
-When you summarise, say what characters said or did, and keep your private notes out of it: “Wren says the forty percent is hers.”
+Give every recurring NPC three things on your scratch pad: what they want, how they come across, and one line they will not cross. Keep that line behind your screen and let the players discover it through play. In Alex’s delve, a copper-scavenger who came to strip a bronze beam drops her pry-bar the instant someone steps beneath it. “I’m not levering on that support structure with a body underneath,” she says flatly, and a tense standoff turns straight into a truce.
 
-The same goes for enemies. “He’s bleeding from the knee and the thigh now, and his bellow has thinned” tells the players he’s in trouble. “Any hit will drop him” tells them exactly how much Stamina he has left. One of those keeps the fight alive.
+In another of Alex’s delves, a hunched ghoul guarding a cracked sarcophagus asks only for stories of real grief. Cal, usually the softest voice at the table, kneels his character down and tells it, in his own words, about a village sexton who spent forty winters reciting the names of the dead, but died with his departed wife's name left unspoken. The room goes still. Alex leaves her dice untouched; the ghoul bows its head and steps aside. Tables talk about nights like that for years.
 
-## Be honest about danger
+The easiest place to give away a secret by accident is during a helpful recap. Summing up a busy negotiation, Kat says, “And Jock will never take more than he’s owed.” Except Jock never said that; he only claimed his father’s share belonged to him. Graeme builds his whole next scheme around Kat’s recap, and Kat has to walk it back awkwardly. When you recap, stick strictly to what NPCs said or did on screen: *“Jock insists the forty percent is his.”*
 
-Alex’s party finds a chest with a thin black slot beside the lock. Ade asks if he can look closer.
+Treat enemies’ Stamina the same way. *“He’s favouring his left knee now and his shouts have gone ragged”* tells the players he is hurting while keeping the fight alive. *“One more hit drops him”* hands them the exact number behind the screen.
 
-“With your mirror you can see a needle in the slot,” says Alex. “Sprung, waiting. If you lift the lid by hand, your fingers are right in its path.”
+## Play hazards straight and state your terms
 
-Ade jams a spike over the spring and opens the chest without a roll. The danger was real, it could be read, and it could be beaten. The players feel clever, which is the whole point.
+Alex’s party spots a narrow black slot cut beside a chest’s lockplate. Ade asks to inspect it with his pocket mirror.
 
-Later the same night, they want to lower a heavy bell safely, and Alex says it can’t be done without some independent support, “and none’s rigged yet”. His notes actually allowed a couple of ways to make it safe, and the players took his “can’t” as final. When an approach is hard, say what makes it hard and what it would take. A flat no sounds more final than you mean it.
+“In the glass you make out a brass needle cocked inside the slot,” Alex says. “Lift the lid bare-handed and your fingers go straight across its path.”
 
-A few more habits:
+Ade wedges an iron spike over the spring and lifts the lid with no roll. The trap was real, readable, and beatable by smart play, and the players feel clever for it.
 
-- **Once you’ve offered an option, keep it,** unless something in the story changes, and then say what changed. Kat once offered “all three of you can go to him”, then a few minutes later allowed only two. Grace noticed.
-- **When the players are short of something, mention what could help.** The party’s lantern died in Alex’s dungeon, and nobody remembered that Ade’s character knew a light cantrip, Alex included.
-- **Say whether help helps before the roll.** If one character holds the lantern while another works a lock, say up front whether that gives Advantage, and why. Alex once rolled first, then said “no Advantage for the light”. On those dice, Advantage would have meant success. Instead his player paid two coins of Fortune to scrape through. Nothing is worse than finding out the terms after you’ve committed.
+Later that night they want to lower a heavy marble statue safely, and Alex says it can't be done without an independent rig, “and none is set up.” Her notes actually allowed two improvised ways to brace it, yet her flat “can’t” shut the idea down on the spot. When an approach looks tough, tell the players what stands in the way and what it would take to make it work. A blunt *no* closes doors you meant to leave ajar.
 
-Get the numbers right before the choice, too. On Eddy’s first night, Raff’s character Hild lands a big axe blow. Eddy says it does 2 damage, and that one more token would make it 3. Raff decides to save his tokens. Ten minutes later Eddy realises the blow already did 3, and that finishing the creature off would have been cheap. He owns it straight away, which is good, but Raff made a choice on wrong numbers, and a correction can’t hand that choice back. Slow down, check, then offer.
+Three small habits keep rulings fair on busy evenings:
 
-## When you get it wrong
+- **Honour options you offer,** unless the fiction shifts, and if it does, explain what changed. Kat once told the crew “all three of you can go in,” then five minutes later let only two through the gate. Graeme noticed straight away.
+- **Remind players of tools already on their sheets when they hit a wall.** When the party’s lantern died in Alex’s crypt, nobody remembered Ade’s character had a light cantrip (Alex included) until after they fumbled in the dark.
+- **Rule on help before the die drops.** If one delver holds a lantern steady while another picks a lock, say up front whether that grants Advantage and why. Alex once let a roll hit the table and only then said “no Advantage for the torch.” On those dice, Advantage would have won outright; instead her player spent two silver Fortune coins to scrape past a term he hadn’t known beforehand.
 
-You will. Kat, deep in a tense bargain, forgets to give Femi the Advantage she’d agreed for his ledger and scales. She only notices after the dice, and the dice say Redd wins.
+Check your arithmetic before putting a spend in front of a player, too. On Eddy’s very first night, Raff’s character Hild lands a heavy axe blow. Eddy announces 2 damage, adding that one more Hope token would bump it to 3. Raff decides to hold his tokens. Ten minutes later Eddy checks the margin and sees the axe already dealt 3, meaning finishing the beast would have been cheap. Eddy owns the slip straight away, yet Raff chose on wrong numbers, and an apology can't hand that moment back. Pause two seconds, check the sum, then make the offer.
 
-“Hang on,” she says. “That’s my mistake. You should have had Advantage there, and I rolled without it. The dice are already out, so here’s where we stand, and here are your choices.”
+## Own your slips without inventing rules
 
-That’s exactly right: say so, keep the dice, and carry on with what the rules allow. Then, because she feels bad, she adds, “Tell you what, if you spend four Luck to win it, I’ll give you two back.” Femi takes the deal happily. It’s kind. But there’s no such rule, and now the table has learned that the Custodian hands back tokens when she feels guilty. Next time, Kat leaves it at the apology.
+Every Custodian makes a bad call sooner or later. Deep in a tense haggle, Kat forgets to give Femi the Advantage she promised for his brass scales and ledger. She catches it only after the dice fall in Redd’s favour.
 
-A minute later Femi tries to change what winning the bargain would get him. Kat holds the line: “The stakes were set before we rolled. You can choose not to spend, but you can’t rewrite what the win buys.” He grumbles, keeps his tokens, and tries a completely fresh approach. That’s the honest version.
+“Hold on,” Kat says. “My fault. You should have had Advantage there, and I rolled straight. The dice are out, so let’s keep them as they fell. Here’s where we stand, and here are your options.”
 
-And when a scene’s question has been answered, stop rolling. Alex’s party carries the reliquary out through the portcullis, which is what the whole scene was about, and then Jo asks to roll to hold the gate a little longer for the others. They’re already through. The roll can’t change anything, so let the scene end.
+Right up to that line, Kat handled it like a pro: admit the error, keep the rolled dice, and stick to the printed rules. Then, feeling guilty, she adds, “Tell you what: spend four Luck to turn it round, and I’ll hand two back.” Femi grabs the deal. It feels generous, yet no such rebate exists in the book, and the table just learned that guilt-tripping the Custodian buys discount Luck. Next time Kat makes a slip, she leaves it at the apology.
 
-## Ending the scene, ending the night
+A minute later Femi tries to sweeten what winning the bargain would get him. Kat holds firm: “We set the stakes before the roll. You can decline to spend, though we don’t rewrite what a win buys.” Femi grumbles, keeps his tokens, and tries a fresh angle. That keeps the whole table steady.
 
-A scene ends when its question is answered, dropped or changed. If the party spends twenty minutes bracing a door against rising water, that’s one scene, however many rolls it takes. It doesn’t become three just because you’d like a milestone sooner.
+And once a scene’s main question is answered, put the dice away. Alex’s party hauls the reliquary clear beneath a falling portcullis (the entire point of the scene) and Joe asks to roll to prop the iron gate open a few seconds longer for the others. Everyone is already through. Nothing hangs on the die, so Alex grins and calls the scene closed.
 
-Mark a scene as perilous when failing its big choice could cost a character Stamina, cost someone’s life, or cost the goal. Some cases catch new Custodians out:
+## Closing the scene, closing the night
 
-- A race against time to fix something is perilous, even if they fix it.
-- A scene where a stranger’s life hangs on what the party does is perilous, even if nobody rolls.
-- A clever safeguard the players earn halfway through doesn’t make the danger they faced disappear.
+A scene ends when its open question is answered, abandoned, or changed. Twenty minutes spent wedging timbers against a flooded bulkhead is still **one scene**, however many rolls it takes; never slice one struggle into three just to hurry a milestone along.
 
-A milestone comes after three or four perilous scenes. When one arrives, say what it refills and what it doesn’t. It isn’t a rest, so a crisis that’s still hanging over a character stays put.
+Count a scene as **perilous or significant** whenever failing its key choice could cost Stamina, a life, or the party’s goal, or when a major turning point occurs. Three edge cases often trip up new Custodians:
 
-At the end of the night, close the books the way Alex does. He runs through what each character spent, lost or left behind, and each character’s Stamina against its maximum. He names the threads still loose. Then he goes round the table and gives everyone a last line in character. Kit’s is usually a joke. Wen’s never is. Then they argue about whose turn it is to bring snacks.
+- A race against a countdown to patch a leak is perilous, even if the crew pulls it off without a scratch.
+- A scene where an NPC’s life hangs on the party’s choice is perilous, even if no die is rolled.
+- Earning a clever safeguard halfway through doesn't erase the danger they stepped into to earn it.
+
+When the third or fourth perilous or significant scene wraps up, award a milestone, and spell out what resets and what does not. A milestone refills Luck, yet it is not a rest, so a lingering crisis effect or untreated wound stays put.
+
+At the end of an evening, close the books the way Alex does. She walks through what each delver spent, broke, or left behind, checks every character’s Stamina against its max, and reads out the loose threads waiting for next week. Then she goes round the table for one closing line in character. Kit’s is usually a joke; Cal’s never is. After that, everyone argues about whose turn it is to bring snacks next Thursday.
 
 ## If you remember nothing else
 
-- Start in the middle of something.
-- Say what’s at stake before the dice.
-- Let the players choose: who acts, what to spend, when to stop.
-- Show the world moving through signs, not numbers.
-- Make Pressure bite when it fills.
-- Give people wants, and keep their secrets.
-- Be honest about danger, and honest about your mistakes.
+- Start in the middle of something already moving.
+- State the stakes before anyone touches a die.
+- Keep choices with the players: who rolls, what to spend, when to pull back.
+- Show hidden clocks through signs in the world, rather than checking off a timer.
+- Let Pressure leave a real mark when it hits 5.
+- Give NPCs wants and hidden lines, and keep secrets out of recaps.
+- Play hazards straight, check your numbers, and own your mistakes without inventing fixes.

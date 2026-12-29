@@ -277,7 +277,7 @@ Building a foe takes thirty seconds and three steps:
    - NPCs do not use the player ledger, so their weak spots may dip below 6.
    - NPCs have **no Luck pool** unless a special hook gives them one, so in opposed tests only players decide whether to nudge dice.
 2. **Set Stamina, edge, and soak:**
-   - Human-scale Stamina by tier: **Minion 1**, **Standard 3**, **Soldier 4**, **Elite 5**, **Monster 6–7**, **Nemesis 8–9**.
+   - Human-scale Stamina by tier: **Minion 1**, **Standard 2–3**, **Soldier 4**, **Elite 5**, **Monster 6–7**, **Nemesis 8–9**.
    - Huge beasts add **+2 Stamina**; a major adversary adds **+4** (or shifts into a nasty second phase at 0).
    - Weapon edge: light **+0**, standard **+1**, brutal **+2**.
    - Armour soak: hide **1**, shell or mail **2**, heavy plate **3**. Note that plate’s third point of soak only helps against heavy blows dealing 4 or more before soak (`1 + edge + margin bonus`); against lighter strikes, soak 3 behaves just like soak 2.

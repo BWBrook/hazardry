@@ -32,7 +32,7 @@ Reveal the truth through signs, rather than exposition.
 - Tougher option: Elite 12, STM 5.
 - Behaviour: wants food and advantage, not a fair fight. It tests, circles, snaps, retreats if badly hurt, and returns if it learns.
 
-## Opening beat
+## Opening scene
 Start with embers low, frost at the cave mouth, a teeth-on-bone crunch beyond the birches, and a slow hungry exhale.
 
 Offer options:
@@ -44,7 +44,7 @@ Offer options:
 Default fail costs: +1 Shadow, tick a clock, lose time or position, Stamina damage, damaged gear, or a harder truth revealed.
 
 ## Ending prompt
-End on one unanswered question: What is making the birch-line wrong?
+End on one unanswered question: What is making the birch-line feel wrong?
 
 Offer next-session options:
 1. Follow the wolf's blood toward the frozen stream (CUN).
