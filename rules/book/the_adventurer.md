@@ -4,7 +4,7 @@
 
 Don’t be a cautious gamer, hovering above the map, with ten minutes to work out the safest move. Be *this* person, right now, with their stubbornness, bad habits, half-truths, and empty stomach. The rules are short so they can step in when a moment truly hangs in the balance, then get right back out of your way.
 
-## Play the person, not the sheet
+## Play the person, leverage the sheet
 
 You can build a capable character on *Hazardry*’s ledger, and there is nothing wrong with knowing what you are good at. What flattens a session is treating the character sheet like a puzzle box: fishing for whichever stat has the highest number, stalling to argue over an edge case, or refusing any risk whose odds sit below seventy percent.
 

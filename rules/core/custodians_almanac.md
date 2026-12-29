@@ -1,45 +1,45 @@
 # Hazardry Custodian's Almanac
 
-Pacing tools, advice on rulings, and optional modules for the Custodian. You will also want a d6 for the random tables.
+Everything a Custodian (game master) needs behind the screen lives here: the running rhythm, the Pressure fuse, monster tiers, pacing guidance, and a shelf of optional tools. Keep a d6 beside your d20 for the random tables.
 
-For the player-facing rules, see the Quickstart and the Adventurer’s Manual.
+For the player-facing rules, see the *Quickstart* and the *Adventurer’s Manual*.
 
 ---
 
 ## Quick guide
 
-### 1. The Custodian's job
+### 1. The Custodian’s job
 
 ![](../../assets/art/ss_decision_loop.png){.wrap-right width=2.1in}
 
-You do three things, on repeat:
+At the table, your loop comes down to three moves, repeated all night:
 
-1. Frame the fiction: concrete details, a hook, a pressure point.
-2. Ask for intent and method: “What do you do, and how?”
-3. Adjudicate (narratively, with a roll, or with an opposed test), then apply the consequences.
+1. **Frame the scene:** concrete details the characters can see, hear, or smell, a hook, and a point of pressure.
+2. **Ask for intent and method:** “What do you do, and how?”
+3. **Judge and answer:** settle it in the story, call a simple test, or run an opposed roll, then make the outcome matter.
 
-If you are reaching for the dice every other sentence, you are probably over-rolling.
+If dice are clattering every second sentence, ease off. Most moments belong to the conversation.
 
 ---
 
 ### 2. When to roll
 
-Call for a roll only when:
+Call for a d20 only when two things are both true:
 
 - the outcome is uncertain, and
-- the outcome matters (risk, time, reputation, resources, irreversible consequences).
+- the outcome matters (injury, lost time, reputation, gear, or a turn you can't undo).
 
 ![](../../assets/art/ss_non_roll_outcomes.png){.wrap-right width=2.1in}
 
-If the player’s approach is plausible and failure would be boring, resolve it narratively.
+If a player’s plan makes sense and failing would only stall the game, skip the die and narrate what happens.
 
-One test settles one attempt. Another roll needs a new approach, a new opportunity, or a stated cost. Safe chores repeated for their own sake, rests, and danger staged on purpose do not count toward milestones.
+One test settles one attempt. Trying again needs a fresh approach, a new opening, or an explicit extra price. Safe chores repeated for their own sake, ordinary rests, and staged danger invented to farm credit never count toward milestones.
 
-**Narrative outcomes:**
+**Resolving without dice:**
 
-- **Yes, and...** clean success with an extra perk.
-- **Yes, but...** success with a cost: time, noise, +1 Pressure, a lost item.
-- **No, but...** failure with progress: you get in, but you are spotted.
+- **Yes, and…** a tidy success with a small extra perk.
+- **Yes, but…** they pull it off at a clear price: lost time, noise, +1 Pressure, or a spent tool.
+- **No, but…** the plan stalls or fails, yet the situation still moves: they force the lock, right as the patrol rounds the corner.
 
 ---
 
@@ -47,17 +47,17 @@ One test settles one attempt. Another roll needs a new approach, a new opportuni
 
 ![](../../assets/art/ss_luck_test.png){.wrap-left width=2in}
 
-Call for players to “Test your Luck!” (or the skin’s equivalent) when pure chance alone decides: rockfalls, blind picks, patrol timings, “did the guard step away for a second?”
+Call out **“Test your Luck!”** (using the skin’s own name) whenever blind chance decides the outcome: loose shale above a trail, picking the right unmarked key in the dark, or whether the sentry glanced away at the exact second.
 
-Use Luck tests sparingly. One or two per dozen beats is plenty; if you have called for two this session, reach for another lever before a third.
+Use Luck tests sparingly. One or two across a dozen scenes is plenty; if you have already called for two this session, reach for a different lever before asking for a third.
 
-Let the fiction adjust recovery: a sacred rite might restore 3 tokens, and a night on Martian rad-dust none.
+Let the setting colour how Luck comes back. A solemn clan rite might restore 3 tokens; a miserable night out in Martian rad-dust might restore none.
 
 ---
 
 ### 4. Pressure and clocks
 
-Every skin runs the same 0-5 Pressure fuse. The whole party shares one track, unless the skin makes it personal, as Mournful Shores does. When it reaches 5, a crisis triggers and the track resets to 0.
+Every skin runs on the same **0–5 Pressure fuse**. Unless a skin makes it personal (as *Mournful Shores* does for Insanity), the whole party shares one track. When it hits 5, a crisis breaks and the track resets to 0.
 
 | Step | Mood | Custodian levers |
 | -- | --- | ------ |
@@ -70,31 +70,32 @@ Every skin runs the same 0-5 Pressure fuse. The whole party shares one track, un
 
 ![](../../assets/art/ss_pressure_fuse.png){.wrap-right width=2in}
 
-**Earning and purging**
+**Adding and clearing Pressure**
 
-- Add +1 Pressure for desperate bargains, taboo acts, noisy heroics, risky rituals, big blunders, and time passing under threat.
-- Remove points through sacrifice, cleansing rites, story quests, cash burn, or hard-won safety.
+- **Add +1 Pressure** for desperate bargains, taboo acts, loud heroics, risky rituals, glaring blunders, or time slipping away under threat.
+- **Clear Pressure** through real sacrifice, cleansing rites, story quests, paying down debts, or reaching hard-won safety.
 
 **Running the fuse**
 
-- If a crisis falls on one character, it falls on the one whose action tipped the track, unless the fiction points elsewhere. When no single action tipped it, as with a group check or a shared hazard, the Custodian names the character the fiction points to.
-- Add up the points from one action. Reaching or passing 5 causes one crisis, then the track resets to 0 with nothing carried over. If a skin already triggers a crisis for that action, it is the same crisis.
-- Penalties and surcharges use the Pressure level at the start of the action. Charge each cost once and resolve the action, then its crisis. Paying a surcharge does not trigger another one, but separate failure costs and backlashes still apply.
-- Step effects add up: everything at or below the current step applies while the track stays there. A one-test penalty fires once when the track first reaches or passes its step, so a jump from 1 to 3 fires step 2's too, and it re-arms only after a crisis resets the track. If the track falls below that step, discard any unused penalty from it. Tolls and extra costs from a step fall only on tests a character chooses to attempt; a defence roll, a test a crisis demands, or a Luck test the Custodian calls for never pays them.
-- A bigger party fills the fuse faster, because more characters take risks and pay costs. If crises come too often for your table, charge shared hazards (time, weather, noise) once per beat for the whole party rather than once per character, or purge more generously. You set the pace; the numbers only describe it.
-- Make every crisis a dramatic twist with real consequences, never a free way to clear the track. State what is at stake before you offer Pressure as a cost.
+- **Crisis target.** When a crisis singles out one character, it lands on whoever took the action that pushed the track to 5, unless the story points clearly elsewhere. When no single roll tipped it (a group test or shared hazard), pick the character the fiction points to.
+- **Combining gains.** Add together all Pressure points coming from one action. Reaching or passing 5 triggers **one** crisis, then resets the track to 0 with nothing carried over. If a skin’s own rule already triggers a crisis for that action, it is the same crisis, never a second one.
+- **Timing and order.** Read penalties and surcharges from the Pressure level at the **start** of the action. Charge each cost once, resolve the roll, then play out any crisis it caused. Paying a surcharge does not trigger an extra crisis, though separate failure costs and backlashes still apply.
+- **Cumulative steps and one-test penalties.** Step effects **add up**: everything at or below the current step stays active while the track remains there. A one-test penalty fires once when the track first reaches or crosses its step (jumping from 1 to 3 fires step 2’s too), and re-arms only after a crisis resets the track. If Pressure drops below that step before the penalty is used, discard the unused penalty.
+- **Toll exemptions.** Extra costs and tolls from a Pressure step apply **only** to tests a character chooses to attempt. Never charge them on a defence roll, a test a crisis forces, or a Luck test you call for.
+- **Party size.** A larger group burns the fuse faster simply because more heroes take risks. If crises are hitting too thick and fast, charge shared hazards (weather, creeping time, noise) once per beat for the whole group rather than per character, or allow Pressure to clear a little more easily. You set the table’s tempo; the track only helps you hold it.
+- **Make crises count.** Every crisis should leave a mark on the scene, never act as a painless way to wipe the track back to zero. Always tell players what is riding on the fuse before offering Pressure as a bargain.
 
 ---
 
-**Example (a shared fuse, using Free Traders' Strain table):**
+**Example (a shared fuse, using *Free Traders*’ Strain table):**
 
-> Strain stands at 1 when a failed jump adds 2. Passing step 2 fires its penalty: every crew member's next EDU or SOC test has Disadvantage, and from now on each risky test a crew member attempts also pays the step-3 toll. Mara uses her penalty at once on a SOC test; she had Advantage, so the two cancel, but the penalty is still spent. Before Holo uses his, shore leave lowers Strain to 1, and his is discarded. If Strain climbs back to 3, the toll returns, but step 2 does not fire again until a crisis resets the track.
+> Strain stands at 1 when a failed jump adds 2. Crossing step 2 fires its penalty: every crew member’s next EDU or SOC test takes Disadvantage, and from step 3 onward each risky test a crew member attempts also carries the step-3 toll. Mara burns off her penalty right away on a SOC test; she has Advantage, so the two cancel to a straight die, and the penalty is spent. Before Holo uses his, shore leave drops Strain back to 1, so his unused penalty is discarded. If Strain climbs back to 3 later, the toll switches back on, yet step 2 will not fire again until a crisis resets the track.
 >
-> Later, the whole crew must keep its nerve under fire, and two of them fail: mark 1 Strain for the group, which tips the track to 5. No single action tipped it, so the Guildmaster names the first to fail as the crisis target. The crisis's own effects last as long as they say, even though the track resets to 0, and any Pressure the crisis itself would add is wiped by that reset.
+> Later, the whole crew tests their nerve under fire and two fail: mark 1 Strain for the group, tipping the track to 5. Because no single action tipped it, the Guildmaster names the first to fail as the crisis target. Whatever lasting consequence the crisis deals stays in play even after the track resets to 0, while any extra Pressure the crisis itself would add is wiped away by that reset.
 
-**Example (Pressure as a lever):**
+**Example (Pressure as a bargain):**
 
-> "*You can kick the door right now. It will work, but it is loud. +1 Pressure.*"
+> *“You can boot that bulkhead open right now. No roll needed, it’ll give, although half the deck will hear the bang. +1 Pressure.”*
 
 ---
 
@@ -102,17 +103,17 @@ Every skin runs the same 0-5 Pressure fuse. The whole party shares one track, un
 
 ![](../../assets/art/ss_clocks.png){.wrap-right width=2in}
 
-Alongside Pressure, you can run one or more **clocks**: named progress meters that track a specific looming outcome.
+Beside Pressure, keep **clocks** handy: named progress meters tracking one concrete danger closing in.
 
-- A clock is usually 4-8 ticks, but any size works.
-- When a clock fills, something happens (“guards arrive,” “the storm closes the pass,” “the cult completes the rite,” “the ship jumps to red alert”).
-- Tick a clock when time passes, after failures, or when players stall. It applies pressure while keeping the dice quiet.
-- Clocks can be public (“Reinforcements: 3/6”) or hidden, revealed only through signs and consequences.
+- Most clocks run **3–8 ticks**, though any length fits.
+- When the last tick fills, the threat arrives: *“watchmen reach the yard”*, *“snow seals the pass”*, *“the abbey choir finishes the rite”*, *“hull breach alarms sound.”*
+- Advance a clock when time passes, after misses, or when the characters stall in the fiction. Clocks keep tension alive without making anyone touch a die.
+- Keep a clock out in the open (*“Reinforcements: 3/6”*) to let the players feel the squeeze, or keep it behind the screen and show its ticks through in-world signs.
 
 **Pressure vs clocks**
 
-- **Pressure** is universal, abstract, and short-cycle: it hits 5, triggers a crisis, then resets to 0.
-- **Clocks** are specific, story-facing, and long-cycle: they track one concrete danger or countdown and reset only when the fiction calls for it.
+- **Pressure** is general, shared across the whole skin, and short-cycle: climb to 5, blow a crisis, reset to 0.
+- **Clocks** are specific, tied to one concrete problem, and reset only when the story resolves them.
 
 ---
 
@@ -122,15 +123,9 @@ Alongside Pressure, you can run one or more **clocks**: named progress meters th
 
 ![](../../assets/art/ss_milestone_bonus.png){.wrap-right width=2in}
 
-Every 3-4 perilous beats (dangerous scenes the characters come through, fights included), award:
+Milestones are described in the *Adventurer’s Manual* section 8. Boons live outside the maths, are optional when milestones are reached, and anchor progress directly in the world.
 
-- +2 build points,
-- a narrative boon (rare item, ally favour, mystic scar, access, safe refuge), and
-- a full Luck pool.
-
-Build points buy on the creation ledger (a score, or a tag at 2 points) and never push a score past its ceiling (attributes 16, Stamina 9); unspent points carry over. Boons sit outside the maths and turn progress into changes in the fiction.
-
-A signature attribute starting at 12 reaches 16 after four milestones if every point goes there. After that, points can go to other attributes, Stamina, or tags, so the character keeps growing in other ways.
+A hero starting with a signature score of 12 hits the ceiling of 16 after four milestones if they pour every point into it. From there, build points naturally spread into secondary stats, Stamina, or tags, rounding the character out instead of inflating numbers forever.
 
 ---
 
@@ -138,32 +133,32 @@ A signature attribute starting at 12 reaches 16 after four milestones if every p
 
 ![](../../assets/art/ss_act_now.png){.wrap-right width=2in}
 
-If players stall, move the world:
+When the table hits a lull or circles the same doorway too long, push the world forward:
 
-- advance Pressure or a clock
-- reveal an omen
-- shift weather / lighting / terrain
-- offer a harsh bargain
-- introduce a threat with a visible timer
+- advance Pressure or tick a clock,
+- show a new omen or clue,
+- shift the weather, light, or footing,
+- put a tempting, costly bargain on the table, or
+- bring in a threat with a visible countdown.
 
 ---
 
-**Example (unstick play):**
+**Example (breaking a logjam):**
 
-> "*While you argue, the lantern sputters. If you do not act, it goes out in one minute.*"
+> *“While you argue over the map, the lantern sputters and drops to a blue ring. Pick a direction, or you’re standing in pitch dark in sixty seconds.”*
 
 ---
 
 ### 7. Optional plugins
 
-- **Totem / Feat:** once per session, gain Advantage on a roll at a cost of 1 Luck or +1 Pressure.
-- **Allies / Pets:** treat as a temporary 3-token Luck pool that depletes on use.
-- **Condition Tracks:** Fear, Radiation, and Madness are extra 0-5 fuses like Pressure, but each is tied to one specific hazard and tracked per character. Use them only when you want a second escalation axis besides Pressure; otherwise use clocks.
-- **Wealth & Attention:** optional 0-4 money track; big spends drop it; flashing wealth draws trouble (Toolkit, Part II H).
+- **Totem / Feat:** once per session, gain Advantage on a fitting roll by spending 1 Luck token or marking +1 Pressure.
+- **Allies / Pets:** give a loyal hound or hireling a 3-token Luck pool of their own that depletes as they step in to help.
+- **Condition Tracks:** Fear, Radiation, or Madness can run as extra 0–5 fuses tracked **per character** for one specific hazard. Use such devices only when a setting truly wants a second escalation track beside Pressure; otherwise a simple clock does the job.
+- **Wealth & Attention:** an optional 0–4 money track where big purchases drop your standing and flashing coin draws trouble (Toolkit, Part II H).
 
 ---
 
-*These few notes are enough to start: mammoth hunts, starship mutinies, whatever the skin demands.*
+*That quick guide is all you need behind your screen to run anything from a mammoth hunt to a starship mutiny.*
 
 ---
 
@@ -171,77 +166,77 @@ If players stall, move the world:
 
 ### 8. Advice for AI Custodians
 
-- Write scenes in 2-5 paragraphs, ending on tension or uncertainty.
-- Offer 2-4 numbered options, and always allow freeform play.
-- State the stakes before rolling: what changes on success and on failure.
-- Roll only for uncertainty and stakes; many beats are pure narrative.
-- Record outcomes: what changed, what was spent, what clock ticked.
+- Keep scenes to 2–5 brisk paragraphs, ending on an open hook or a live point of tension.
+- Offer 2–4 numbered options whenever helpful, and always welcome freeform moves beyond them.
+- State success and failure stakes *before* rolling.
+- Roll only when uncertainty and stakes both warrant it; let plenty of beats resolve straight in the fiction.
+- Record every change right away: spent Luck, lost Stamina, Pressure ticks, clocks, and loose ends.
 
-Keep the dice neutral. Use a method the table trusts (physical dice, a local tool, or a transparent roll function), and always show the result, the margin, and any offer to spend Luck. In an opposed test, show both dice before that offer.
+Keep dice strictly neutral. Use physical dice, a local roller, or a transparent roll tool, and show the rolled number, the margin, and any eligible Luck spend plainly. In an opposed test, always show both dice before offering a Luck nudge.
 
-See the AI for Solo Play chapters for more on AI Custodian play and the agent harness.
+See the *AI for Solo Play* chapters at the back of the book for fuller guidance on AI Custodians and the repository harness.
 
 ---
 
 ### 9. Pacing: beats, acts and sessions
 
-Play falls into scenes and acts, as an episode of television does, though a Hazardry story runs as long as it needs.
+Campaigns fall naturally into scenes and acts, much like a television drama, though a *Hazardry* tale runs as long as its story needs.
 
-- **Beat:** one scene, with one open question. It ends when the question is answered, dropped or changed, or when the story cuts to another place or time. A beat must change something, so do not slice scenes thin. It is perilous when failure could cost Stamina, a life or the goal.
-- **Act:** four to six beats, ending at a turn (a reveal, a reversal, a hard choice) or a pause (camp, port, a safe bed).
-- **Session:** a sitting at the table. Without sittings, as when a player returns to an AI Custodian whenever they like, a session is two acts, about ten beats, closed at an act break. Once-per-session powers refresh then.
-- **Arc:** the story. An adventure-sized problem usually takes three to six acts.
+- **Beat:** a single scene built around one open question. It ends when that question is answered, dropped, or transformed, or when the story cuts to another place or time. Something should change in every beat, so avoid chopping one encounter into tiny slices. Mark a beat **perilous** whenever failure could cost Stamina, a life, or the party’s goal.
+- **Act:** four to six beats closing on a turn (a reveal, a reversal, a hard dilemma) or a breather (camp, port, a warm bed).
+- **Session:** one sitting at the table. When play has no fixed sittings (for instance, dipping in and out with an AI Custodian across the week), treat two acts (roughly ten beats) as one session, closing at an act break. Once-per-session powers refresh then.
+- **Arc:** the full adventure or storyline, usually three to six acts from opening hook to climax.
 
-These numbers sketch a typical pace. They are not quotas: never steer a scene to hit them.
+The table below sketches a typical tabletop pace. Read it as a rough compass, never as quotas to hit:
 
 | Unit | Pace |
 | ---- | ---- |
-| Beat | 0-3 rolls outside a fight (a fight is one beat); about six beats in ten have a roll; about half are perilous; Pressure rises in about one beat in three |
-| Act | a turn at its end; one or two fights at most; one pause for a short rest when the fiction allows |
-| Session | about one milestone; one or two Luck tests; a crisis every session or two |
-| Arc | two to four milestones and one or two crises before its question is answered |
+| Beat | 0–3 rolls outside a fight (a fight counts as one beat); roughly six beats in ten include a roll; roughly half are perilous; Pressure ticks up in roughly one beat in three |
+| Act | a clear turn at its close; one or two fights at most; one breather for a short rest where the story allows |
+| Session | roughly one milestone; one or two Luck tests; a crisis every session or two |
+| Arc | two to four milestones and one or two crises before the main question settles |
 
-If a beat stalls, with more than three rolls outside a fight or a dozen exchanges without the question moving, cut away, escalate or resolve it.
+If a non-combat beat drags past three rolls or a dozen exchanges without moving its core question, cut ahead, escalate the threat, or settle it and move on.
 
 ---
 
 \clearpage
 
-# Custodian's Toolkit
+# Custodian’s Toolkit
 
-*Optional material for designers, tinkerers, and Custodians who like tables.*
+*Optional machinery, design notes, and reference tables for tinkering Custodians.*
 
 ---
 
-## Part I. Why the chassis works
+## Part I. How the game engine works
 
 ### A. Why five numbers?
 
-Five broad attributes cover almost any action without a skill list, and the d20 turns each point into a clear 5% step on an ordinary roll. The build economy keeps power creep in check: the refund cap limits how far a new character can specialise, yet from the standard budget up a determined player can still start with a 16.
+Five broad attributes cover almost anything a hero tries without needing a skill list, and a d20 turns every single point into a plain 5% step on an ordinary roll. Meanwhile, the point-buy economy keeps early power creep in check: the 8-point refund cap limits how lopsided a starting hero can be, yet from the standard 6-point budget upward a focused player can still open with a 16.
 
 ### B. Burning Luck: when it matters
 
-- **Save the day:** flip a miss into a glancing hit to avoid disaster.
-- **Deepen a hit:** spend tokens after a winning attack to reach the next full 5 points of margin for +1 damage.
-- **Turn the plot:** burn your last 3 Luck on a vital opposed roll, knowing future Luck tests are now long shots.
+- **Save your skin:** nudge a near-miss into a grab on the ledge before disaster hits.
+- **Punch through mail:** spend tokens *after* winning an attack to cross the next full 5 points of margin for +1 damage.
+- **Turn the whole night:** burn your last 3 Luck on a decisive opposed roll, knowing any Luck test for the rest of the act just turned into a long shot.
 
-> **Guideline:** a pool under 4 tokens means “walk gingerly”; under 2 means “pray for a milestone”.
+> **Rule of thumb:** below 4 tokens means “tread carefully”; below 2 means “hope a milestone is round the corner.”
 
 ### C. Sample builds (baseline 10/5)
 
-Each costs exactly 6 build points, with trade-offs wherever a score drops below baseline (never more than the 8-point refund cap). Bold marks the signature scores.
+Each costs exactly 6 build points, mixing build points with trade-offs below baseline (always within the 8-point refund cap). Bold numbers mark each character’s strengths.
 
 | Concept | MGT | REF | INT | EMP | LCK | STM |
 | ----- | --- | --- | --- | --- | --- | --- |
 | Scholar       | 7      | 10  | **14** | 10     | **11** | 4   |
-| Iron Brute    | **15** | 7   | 6      | 9      | 10  | **7** |
-| Silver-tongue | 8      | 10  | **11** | **13** | 10  | 5   |
+| Iron Brute    | **15** | 7   | 6      | 9      | 10     | **7** |
+| Silver-tongue | 8      | 10  | **11** | **13** | 10     | 5   |
 
 ---
 
 ### D. Why the defender wins ties
 
-In an opposed test, ties and double failures go to the defender, so at equal scores the attacker wins only 25-46% of exchanges, depending on the scores (Table 9.2). This is deliberate. The defender is whoever holds the current position, and changing a position should take a clear win. In a fight both sides attack in turn, so the rule slows the exchange for everyone rather than favouring one side. Low scores make contests whiffy and high scores make them decisive, and a fair fight is a poor bet at every level. Tell players so: it is why ambush, numbers, and position matter.
+In an opposed test, ties and double failures go to the defender, which means that at equal scores an attacker wins only 25–46% of exchanges depending on the attribute level (Table 9.2). That bias is deliberate. The defender is whoever already holds the ground, and forcing someone off their footing should take a decisive margin. Because both sides take turns attacking in a fight, the rule keeps skirmishes tense for everyone rather than handing an unfair gift to NPCs. Low attribute scores produce messy, scrappy exchanges while high scores land decisively, and a fair, toe-to-toe slugfest is a poor gamble at every tier. Tell your players that early: it makes ambush, teamwork, high ground, and clever positioning matter right away.
 
 ---
 
@@ -249,9 +244,9 @@ In an opposed test, ties and double failures go to the defender, so at equal sco
 
 ### A. Tone dial: build-point pool
 
-The starting budget (Adventurer’s Manual 2.3) sets the tone: 0 for grim survival, 6 for standard play (the default), 12 for pulp competence, 16 for heroic flair, or any number that suits your table. At 0, every strength is paid for with a weakness, and any tag beyond a skin’s free grant is earned at a milestone.
+The starting budget (*Adventurer’s Manual* 2.3) sets the flavour of day one: **0** for grim survival, **6** for standard play (the default), **12** for pulp competence, **16** for heroic flair, or any figure your group prefers. At 0 build points, every strength is paid for with a flaw, and any tag beyond a skin’s free grant is earned at a milestone.
 
-Build points let heroes raise a signature strength or shore up a weakness without lowering their other scores. Lowering pays back at most 8 points (Adventurer’s Manual 2.2), so the budget also limits how far a character can specialise: at 0 no attribute starts above 14. At the top end the 16 ceiling binds, so a heroic budget buys breadth, not a taller spike.
+Because lowering scores refunds at most 8 points (*Adventurer’s Manual* 2.2), the budget also shapes how far a new character can specialise: on a grim 0-point budget, no attribute starts above 14. At the upper end, the lifetime ceiling of 16 keeps things grounded, so a heroic budget buys breadth and resilience rather than a towering spike.
 
 ### B. Pressure colour suggestions
 
@@ -265,73 +260,74 @@ Build points let heroes raise a signature strength or shore up a weakness withou
 
 ![](../../assets/art/ss_npc_card.png){.wrap-right width=2.5in}
 
-1. Pick a threat tier. Its number is the one that matters: Peasant 8, Soldier 10, Elite 12, Monster 14, Nemesis 16.
-   - This number is the NPC’s **tier score**: the roll-under target for their main actions.
-   - You can run simple NPCs with one score, using the tier score for most rolls.
-   - For a little texture, give them a strong/weak pair:
-     - one “best” attribute at tier,
-     - one “worst” attribute at tier - 4,
-     - anything else at tier - 2 (or improvise from the fiction).
-   - NPCs use a freer ledger, so their scores may fall below player-character floors.
-   - NPCs have no Luck pool unless a hook grants one, so in opposed tests only the player decides whether to nudge.
-2. Assign Stamina, edge and soak:
-   - Stamina by tier (human scale): Peasant 3, Soldier 4, Elite 5, Monster 6, Nemesis 7.
-   - Large beasts add +2 Stamina; a boss adds +4 (or gets a second phase at 0).
-   - Weapon edge: light +0, standard +1, brutal +2.
-   - Armour soak: hide 1, shell 2, plate 3. Plate’s third point matters only against a hit that would deal 4 or more before soak (1 + edge + 1 per full 5 points of margin); against weaker hits it protects no better than soak 2.
-3. Give a hook: one special move or rule that makes them distinct (“mind-spike forces a Luck test”, “web-snare: a failed Reflex test leaves the target stuck until cut free”, “howl: on a natural 20, targets mark +1 Pressure”).
+Building a foe takes thirty seconds and three steps:
 
-How hard each tier hits, as a worked example. Standard PCs (attribute 12, blade, hide, Stamina 5) face one-score NPCs with tier Stamina: a Peasant unarmed, a Soldier or Elite with blade and hide, a Monster with edge +2 and soak 1, a Nemesis with edge +2 and soak 3. Assume fair initiative, no Luck spending, no retreat, every PC attacking the one foe, and the foe striking the most wounded PC. Then a Peasant almost never beats a lone PC, a Soldier wins about one fight in five, and an Elite is a coin flip. Two PCs beat a Monster about 63% of the time and three about 93%; four PCs beat a Nemesis about 85% of the time and lose 1.5 of their own on average. Read these as examples of how numbers and position matter, not as encounter ratings.
+1. **Pick a threat tier.** One number carries most of the weight: **Minion 6**, **Standard 8**, **Soldier 10**, **Elite 12**, **Monster 14**, **Nemesis 16**.
+   - That figure is the NPC’s **tier score**, used as their roll-under target for main actions.
+   - Minor NPCs need nothing more than that single number.
+   - For named foes or memorable beasts, sketch a quick profile: one best attribute at **tier**, one weak spot at **tier - 4**, and everything else at **tier - 2** (or simply judge from the scene).
+   - NPCs do not use the player ledger, so their weak spots may dip below 6.
+   - NPCs have **no Luck pool** unless a special hook gives them one, so in opposed tests only players decide whether to nudge dice.
+2. **Set Stamina, edge, and soak:**
+   - Human-scale Stamina by tier: **Minion 1**, **Standard 3**, **Soldier 4**, **Elite 5**, **Monster 6-7**, **Nemesis 8-9**.
+   - Huge beasts add **+2 Stamina**; a major adversary adds **+4** (or shifts into a nasty second phase at 0).
+   - Weapon edge: light **+0**, standard **+1**, brutal **+2**.
+   - Armour soak: hide **1**, shell or mail **2**, heavy plate **3**. Note that plate’s third point of soak only helps against heavy blows dealing 4 or more before soak (`1 + edge + margin bonus`); against lighter strikes, soak 3 behaves just like soak 2.
+3. **Add a memorable hook:** a signature trick that makes this creature feel like itself (*“mind-spike forces a Luck test”*, *“web-snare: miss a Reflex test and you are pinned until cut free”*, *“howl: anyone rolling a natural 20 marks +1 Pressure”*). Monster and Nemesis tier opponents might have two (or more) hooks, to flexibly define their power or significance, but don't overdo it.
 
-Examples:
+**How hard each tier hits (rough table benchmarks).** To get a feel for the numbers, picture standard heroes (score 12, +1 blade, soak-1 hide, Stamina 5) fighting a lone foe with no Luck spent, no retreat, fair side initiative, all heroes piling onto the target while it strikes whichever hero is hurt worst. Against an unarmed standard foe, a lone hero almost never loses; a blade-and-hide Soldier takes down a lone hero about one fight in five; an Elite with matching gear is an even coin flip. Against a Monster (+2 edge, soak 1), two heroes win roughly 63% of the time and three win about 93%. Against a plate-armoured Nemesis (+2 edge, soak 3), four heroes win roughly 85% of the time (notwithstanding its hooks), typically with one or two of their own hitting the floor before it drops. Read those figures as a rough feel for how numbers and teamwork scale, never as rigid encounter-building ratings.
 
-- **Tunnel Brute (Elite 12):** MGT 12, REF 8, STM 5; edge +1 club, soak 1 hide; on a hit it may drag the victim 5 m into darkness.
-- **Cave Bear (Monster 14, large):** MGT 14, REF 8, STM 8; edge +2 maul, soak 1 thick fur; when an attacker rolls a natural 20, the bear counter-swipes for 1 STM.
+**Two ready examples:**
+
+- **Tunnel Brute (Elite 12):** MGT 12, REF 8, STM 5; edge +1 iron-shod club, soak 1 hide; on a hit it may drag the victim 5 m back into the dark.
+- **Cave Bear (Monster 14, large):** MGT 14, REF 8, STM 8; edge +2 maul, soak 1 thick fur; whenever an attacker rolls a natural 20 against it, the bear counter-swipes for 1 STM.
 
 ### D. Fatal harm (one-line universal override)
 
-> **Fatal:** this harm ignores Stamina and soak; a struck target drops to 0 Stamina unless they have the listed countermeasure.
+> **Fatal:** ignores Stamina and soak; a struck target drops straight to **0 Stamina** unless they have the stated countermeasure.
 
-Use it sparingly, flag it clearly, and state the counter up front.
+Save this for truly lethal dangers, announce it plainly up front, and always state what beats it.
 
 | Setting | Fatal weapon / event | Countermeasure |
 |---|----|-----|
 | **Service Duct Blues** | Rapid decompression | Sealed suit **or** an emergency bulkhead seal |
 | **Iron & Ruin** | Basilisk gaze | Averting eyes behind a polished bronze mirror |
 | **Clanfire** | Mammoth stampede crush | Spending 1 Luck (Clanfire: Instinct) **and** passing a Reflex/Fleetness roll to dive clear |
-| **Candlelight Dungeons** | Assassin's throat-slit on sleeping victim | Staying conscious or wearing a gorget helmet while resting |
+| **Candlelight Dungeons** | Assassin’s throat-slit on a sleeping victim | Staying awake or wearing a gorget helmet while resting |
 
-**How to apply**
+**Using Fatal harm**
 
-1. Declare it: Fatal (counter: X).
-2. If the target lacks the counter, they drop to 0 Stamina at once, and the usual rules for collapse follow (Adventurer’s Manual section 4).
-3. Counters can be equipment, a successful roll, or a resource spend; keep them explicit.
+1. Call it out plainly before the roll: *Fatal (counter: X)*.
+2. If the target lacks the counter and takes the hit, they drop immediately to 0 Stamina and the normal collapse rules apply (*Adventurer’s Manual* section 4).
+3. Counters can be gear, a passed test, or a resource spend; keep them unmistakable.
 
 ### E. Advantage source list (example set)
 
 - Solid cover (Dodge Adv.)
-- Has the high ground (Melee Adv.)
-- Blind firing (Ranged Dis.)
-- Exhausted (Stamina 2 or less: Dis. on physical)
+- High ground (Melee Adv.)
+- Firing blind into smoke or dark (Ranged Dis.)
+- Exhausted at Stamina 2 or less (Dis. on physical tests)
 
-Add or prune per skin.
+Trim or expand to match your skin.
 
-Advantage on attack is the stronger lever. It raises the chance to hit and, by keeping the lower die, deepens the margin that adds damage. At equal scores of 10, attack Advantage lifts the chance to hit from 36% to 56%, while defence Advantage lowers it only to 27%. Sources never stack, and Advantage and Disadvantage together cancel to one die.
+Keep in mind that **attack Advantage** packs more punch than defence Advantage: besides lifting the odds of landing a blow, keeping the lower die also deepens the margin that drives extra damage. At equal scores of 10, Advantage on the attack lifts a striker’s win rate from 36% to 56%, whereas Advantage on defence trims it only to 27%. Sources never stack, and Advantage paired with Disadvantage cancels back to a single d20.
 
 ### F. Milestone boon bank (d6): mixed examples
 
-1. Trusted ally owes a favour
-2. Rare gadget (once: Advantage on one relevant test)
-3. Mystic scar (+1 build point earmarked for your signature stat)
-4. Hidden refuge grants full Luck reset mid-adventure
-5. Weapon gains +1 edge vs. one foe type
-6. Vision of future: ask the Custodian one yes/no question about next session
+1. A trusted ally owes you a real favour.
+2. A rare gadget or relic (once: Advantage on a fitting test).
+3. A battle-mark or mystic scar (+1 build point earmarked for your signature stat).
+4. A hidden refuge that grants a full Luck refill mid-adventure.
+5. A cherished weapon gains +1 edge against one specific kind of foe.
+6. A flash of foresight: ask the Custodian one yes/no question about next session.
 
 ### G. Conversion pointers
 
-- **d100 games:** divide the skill by 5 for an approximate attribute.
-- **2d6+stat games:** as a rough character translation, use 10 + stat as the attribute (a +2 becomes 12). It is not a probability match.
-- **Old-school AC:** halve the armour’s bonus to AC over no armour, round down, and use that as soak, to a maximum of 3 (leather 1, plate 3).
+Adventure modules written for other RPG games can be quickly converted to *Hazardry* play using the following guidelines (and a bit of common-sense judgement):
+
+- **Old-school Armour Class:** halve the armour’s bonus over unarmoured AC, round down, and use that as soak, capped at 3 (leather 1, plate 3). For monsters, estimate the tier using hit dice and match special abilities to hooks.
+- **d100 games:** divide a percentile skill by 5 for a quick *Hazardry* attribute.
+- **2d6+stat games:** use `10 + stat` as a rough character translation (so +2 becomes 12). Treat it as a starting point rather than an exact probability match!
 
 ---
 
@@ -339,9 +335,9 @@ Advantage on attack is the stronger lever. It raises the chance to hit and, by k
 
 ### H. Wealth & attention (optional money subsystem)
 
-By default, Hazardry tracks coins, credits, and rations loosely in the fiction, outside the carry limit.
+By default, *Hazardry* handles coins, credits, and daily rations loosely in the story, outside the six-item carry limit.
 
-If you want money to carry weight at the table, track a single **Wealth** score per party or per character:
+If your table wants money to press harder on decisions, track a single **Wealth** score (0–4) for the party or for each character:
 
 | Wealth | Name   | What it means (examples) |
 | -- | ---- | --------- |
@@ -353,23 +349,23 @@ If you want money to carry weight at the table, track a single **Wealth** score 
 
 ![](../../assets/art/ss_money_trouble.png){.wrap-right width=2in}
 
-**How to use it**
+**Using Wealth**
 
-- Ignore trivial costs.
-- When a purchase matters, give it a cost tier (0-4).
-  - If Wealth meets or beats the tier, they can afford it. A large purchase also lowers Wealth by 1 (minimum 0).
-  - If Wealth is below the tier, call for a Luck test. On a success they scrape it together, but Wealth drops by 1 (minimum 0) or they take a complication: a debt, a favour owed, a suspicious seller. On a failure, they can afford it only at a hard cost: a Debt clock, +1 Pressure, a dangerous favour.
+- Ignore petty expenses (ale, trail bread, lantern oil).
+- When a purchase matters, give it a cost tier from 0 to 4.
+  - If your Wealth meets or beats the tier, you buy it. A major outlay drops Wealth by 1 (minimum 0).
+  - If your Wealth sits below the tier, make a **Luck test**. On a success you scrape the price together, yet Wealth drops by 1 (minimum 0) or a string comes attached (a debt, a favour owed, a nervous fence). On a failure you can still get it only at a steep price: a Debt clock, +1 Pressure, or a dangerous obligation.
 
-**Attention.** When Wealth is 3 or more and they flash it in public (big bribes, rare purchases, loud luxury), add +1 Pressure or start or tick a Heat or Threat clock.
+**Attention.** Whenever Wealth sits at 3 or higher and the party flashes it in public (hefty bribes, rare purchases, loud spending), mark +1 Pressure or start or tick a Heat or Threat clock.
 
-Rename Wealth to suit the skin (Coin, Dollars, Credits, Supplies, Influence, Cargo Scrip) and keep the procedure.
+Rename Wealth to fit your skin (*Coin*, *Dollars*, *Credits*, *Supplies*, *Influence*, *Cargo Scrip*) and run the exact same procedure.
 
 ### Using this chapter
 
-Hand the two-page Quickstart to the players and keep this chapter behind the screen.
+Hand the two-page *Quickstart* to the players, tuck this chapter behind your screen, and keep a pencil handy for clocks.
 
-The text is licensed CC-BY 4.0: trim it, hack it and translate it, as long as you credit the source.
+This text is licensed CC-BY 4.0: trim it, hack it, and translate it freely, so long as you credit the source.
 
 ---
 
-> “*This is a pocket atlas of unwritten stories: enough to guide you, never enough to cage you.*”
+> *Keep your notes light, let the dice speak when it counts, and slide a fresh sheet under your mug whenever the map runs off the edge.*
