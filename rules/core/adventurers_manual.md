@@ -127,7 +127,7 @@ Before creation begins, the Custodian picks a starting budget to match the campa
 2. **Write down the baseline:** five attributes at 10, Stamina 5.
 3. **Pick what makes this person stand out** and raise one or two signature scores.
 4. **Balance the ledger.** Pay for raises and any tags with your build points, and cover extra raises by lowering other scores (-2 for each extra +1, up to the 8-point refund cap). Keep every score in range (attributes 6–16, Stamina 3–9), and start with your Stamina and Luck pool full (for example, LCK 8/8 and STM 7/7).
-6. **Pack 3–6 items of gear.** Your skin lists typical weapons, armour, and tools.
+5. **Pack 3–6 items of gear.** Your skin lists typical weapons, armour, and tools.
 
 ### 2.5 Worked example (build points + trade-offs)
 
@@ -284,13 +284,13 @@ Armour soak subtracts from incoming damage point for point. Attacker margin push
 
 \clearpage
 
-## 7. Carry limit
+## 7. Carry limit & wealth
 
 ![](../../assets/art/ss_item_carry_limit.png){.wrap-left width=2in}
 
 You can carry **six substantial items** (weapons, armour, heavy packs, lanterns, bulky toolkits) without slowing down. Hauling more than six imposes Disadvantage on agility tests (usually REF). Small pocket odds and ends (chalk, keys, flint, folded notes) do not count against your limit.
 
-Coins, credits or loose cash sit outside the carry limit and are handled informally in the story. If your table wants money to bite harder, use the optional Wealth track (0–4) in the *Custodian’s Almanac*.
+**Wealth (0–4).** Coins, credits, and daily rations sit outside the carry limit. Rather than counting every copper piece, the party (or each hero) tracks a single **Wealth** score from **0 (Broke)** to **4 (Rich)**, starting at **2 (Steady)** unless the Custodian or skin sets a harsher or grander tone (barter settings like *Clanfire* set it aside altogether). Ignore petty purchases. When a big outlay matters, the Custodian names its cost tier (0–4): meet or beat the tier to buy it (major outlays drop Wealth by 1), or roll a **Luck test** to scrape it together if you fall short. Flashing Wealth 3 or higher in public invites Pressure or unwanted attention. See the *Custodian’s Almanac* (Toolkit, Part II H) for the full table and rules.
 
 ---
 
@@ -304,17 +304,14 @@ Pressure is the game’s fuse. It ticks upward whenever the party pushes its luc
 
 **How the fuse runs**
 
-- **Crisis and reset.** When Pressure reaches **5**, a crisis breaks over the table, and the track then resets to **0**.
-- **Who takes the hit.** If a crisis targets one character, it falls on whoever took the action that tipped the track to 5, unless the fiction points clearly elsewhere. When no single roll tipped it (such as a group test or a shared hazard), the Custodian names the character the fiction points to.
-- **Combining gains.** If a single action adds more than one point of Pressure, add them together. Reaching or passing 5 triggers **one** crisis, then resets the track to 0 with no leftover carried over. If a skin’s own procedure already forces a crisis on that same action, treat it as that single crisis, never two.
-- **Timing and order.** Check Pressure penalties and surcharges against the track’s level at the **start** of the action. Pay each cost once, resolve the roll, and then handle any crisis the action triggered. Separate failure penalties and skin backlashes still apply in full.
-- **Cumulative steps.** A skin’s Pressure table lists an effect at each step, and those effects **add up**: everything at or below the current step stays active while the track sits there.
-- **One-test penalties.** A one-time penalty (such as Disadvantage on your next test) fires once when the track first reaches or passes its step (so a jump from 1 to 3 fires step 2’s penalty too) and does not re-arm until a crisis resets the track. If Pressure drops below that step before you spend the penalty, discard the unused penalty.
-- **Toll exemptions.** Extra costs and tolls printed on a Pressure step apply **only** to tests a character *chooses* to attempt. They never fall on a defence roll, a test forced by a crisis, or a Luck test the Custodian calls for.
+- **Crisis and reset.** When Pressure reaches **5**, a crisis breaks over the table, and the track then resets to **0**. If a crisis singles out one hero, it lands on whoever triggered it unless the story points elsewhere.
+- **Steps add up.** Each step on a skin’s Pressure table adds its effect while the track stays there. A one-off penalty (such as Disadvantage on your next test) fires once per climb; if Pressure drops below that step before you use it, the unused penalty drops away too.
+- **Tolls hit choices, not reactions.** Extra costs and tolls printed on a Pressure step apply **only** to tests a character *chooses* to attempt. They never fall on a defence roll, a test forced by a crisis, or a Luck test the Custodian calls for.
+- **Full timing and edge cases.** Multi-point jumps, exact resolution order, and group triggers are handled by the Custodian (*Custodian’s Almanac*, section 4).
 
 **Milestones**
 
-Every **3–4 perilous or significant beats** (dangerous scenes the party lives through, fights included, or notable story-related events), the Custodian awards a **milestone**. Each milestone grants:
+Every **3–4 perilous or significant scenes** (dangerous encounters the party lives through, fights included, or notable turning points in the story), the Custodian awards a **milestone**. Each milestone grants:
 
 - **+2 build points**, spent on the creation ledger (for instance, +1 to a score at or above baseline, +2 below baseline, or a new tag),
 - **a full Luck pool** (section 3), and 

@@ -40,7 +40,7 @@ Roll under your score, count the margin, burn Luck on close calls, and watch Pre
 - *Damage & soak.* An attack is an opposed test. A winning hit deals 1 + edge + 1 per full 5 points of margin, minus armour soak (1-3); minimum 1.
   - Natural 1 ignores soak and adds +1 damage.
 - *Carry limit.* Up to 6 big items; more gives Disadvantage on agility tasks (usually Reflex).
-- *Money.* Kept loose in play unless using the optional Wealth track (0-4) from the Custodian’s Almanac.
+- *Wealth (0-4).* Broke (0) to Rich (4); start at 2. Meet cost tier to buy, Test Luck if short; flashing 3+ draws Pressure.
 - *Pressure track (0-5).* Shared by the whole party unless a skin says otherwise. Each skin names it and its crises; with no skin, the Custodian does. At 5 a crisis hits, then the track resets to 0.
 
 *Example (check + nudge):* REF 12, you roll 15: fail (margin -3).
@@ -64,7 +64,7 @@ The core book’s ten skins:
 - Time Odyssey (Victorian time travel): Anomaly track; paradox and epoch mapping.
 - Briar & Benedictine (monastic mystery): Sin track; clues and confession.
 - Rust & Domes (red planet noir): Heat track; psionics and corporate scrutiny.
-- Candlelight Dungeons (classic dungeon crawl): Fatigue track; torchlight and spell backlash.
+- Torchlit Dungeons (classic dungeon crawl): Fatigue track; torchlight and spell backlash.
 - Service Duct Blues (lower-decks starship drama): Stress track; scans and miracle repairs.
 - Mournful Shores (1920s horror): personal Insanity track; forbidden rites and a failing lantern.
 - Free Traders of the Drift Marches (space trade): Strain track; jump routes and debt.
@@ -84,7 +84,7 @@ The core book’s ten skins:
 5. Offer 2-4 options when players hesitate, with at least one trade-off needing no roll.
 6. Offer a Luck nudge when a roll just misses and the price would be tempting.
 7. Raise Pressure for big blunders, dark bargains, noisy heroics, or time slipping away.
-8. Award a milestone every 3-4 perilous beats (dangerous scenes): +2 build points and a boon.
+8. Award a milestone every 3-4 perilous scenes: +2 build points, full Luck, and an optional boon.
 9. If play stalls, ratchet Pressure, change the weather, offer a hard bargain, or show a threat.
 
 ---

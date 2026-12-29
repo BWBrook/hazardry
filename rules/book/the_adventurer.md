@@ -51,7 +51,7 @@ There is no single right answer, which is what makes the pool an interesting tra
 
 When a roll goes against you in *Hazardry*, the scene does not stall with a dull *“nothing happens.”* Something shifts: you lose footing, snap a strap, wake the wrong watcher, buy half of what you wanted at an exorbitant price, or watch the Pressure track tick upward. Your character wants to live, so fight for that, and let the bruises land when they come.
 
-Combat follows the same rule. Violence in *Hazardry* tends to be quick and unforgiving, and “winning” means whatever gets you what you came for. Most beasts and mercenaries value their own skins, and the Custodian plays them that way. Milestones, too, come from surviving perilous beats, whether that be from piling up bodies, paying off the guards, or skirting encounters in the shadows.
+Combat follows the same rule. Violence in *Hazardry* tends to be quick and unforgiving, and “winning” means whatever gets you what you came for. Most beasts and mercenaries value their own skins, and the Custodian plays them that way. Milestones, too, come from surviving perilous scenes, whether that be from piling up bodies, paying off the guards, or skirting encounters in the shadows.
 
 - Never pick a fair fight if you can arrange an unfair one.
 - Run away when the odds sour. Coming home breathing counts as a win.

@@ -112,7 +112,7 @@ class BookExampleTests(unittest.TestCase):
             r"blade \(edge \+(\d+)\) at margin \+(\d+) against mail \(soak (\d+)\).*?= \*\*(\d+)\*\*", example,
         )
         larger_margin, larger_damage, weak_margin, minimum = self.claim(
-            r"At margin \+(\d+) it would have been (\d+)\. A weak jab at margin \+(\d+) still deals the minimum (\d+)", example,
+            r"At margin \+(\d+)(?: \([^)]*\))? it would have been (\d+)\. A weak jab at margin \+(\d+) still deals the minimum (\d+)", example,
         )
         for wanted_margin, wanted_damage in ((margin, damage), (larger_margin, larger_damage), (weak_margin, minimum)):
             with self.subTest(margin=wanted_margin), patch.object(_dice, "roll_d20", return_value=12 - wanted_margin):

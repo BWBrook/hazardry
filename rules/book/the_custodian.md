@@ -47,7 +47,7 @@ You do not need ten pages of backstory to run a memorable evening. You need thre
 2. **What is true right now:** the room, the weather, the immediate snag, and what happens in the next minute.
 3. **Opponents with goals:** who wants something here, what they will do to get it, and what happens if the players sit on their hands.
 
-Even a published scenario becomes runnable once you hold the opening beat and those moving forces in your head. Discover the rest alongside the table.
+Even a published scenario becomes runnable once you hold the opening scene and those moving forces in your head. Discover the rest alongside the table.
 
 ### Rulings on the fly
 
