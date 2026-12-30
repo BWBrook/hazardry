@@ -91,11 +91,11 @@ That ceiling of 16 is deliberate: even a legendary hero still misses on 17–19,
 
 Skins rename and flavour the five scores, yet the core game always covers the same five domains. Throughout this manual we use the default names:
 
-- **MGT:** Might (strength, endurance, force, close-quarters power).
-- **REF:** Reflex (speed, balance, coordination, stealth, aim).
-- **INT:** Intellect (knowledge, planning, perception, technical craft).
-- **EMP:** Empathy (social sense, willpower, leadership, composure).
-- **LCK:** Luck (your spendable token pool, and your target when sheer fate decides).
+- **Might (MGT):** strength, endurance, force, close-quarters power.
+- **Reflex (REF):** speed, balance, coordination, stealth, aim.
+- **Intellect (INT):** knowledge, planning, perception, technical craft.
+- **Empathy (EMP):** social sense, willpower, leadership, composure.
+- **Luck (LCK):** your spendable token pool, and your target when sheer fate decides.
 
 ### 2.2 The point-buy economy (trade-offs and build points)
 
@@ -231,17 +231,17 @@ Within each side’s turn, the players (or the Custodian, for NPCs) decide in wh
 Each attack is an opposed test:
 
 1. **The attacker** rolls under the attribute that matches how they strike:
-   - Heavy or forceful (wrestle, smash, cleave): usually **MGT**.
-   - Fast or precise (finesse blades, bows, thrown knives, quick shots): usually **REF**.
-   - Clever or technical (aiming for a joint in the armour, gadgets, tactical tricks, spells): usually **INT**.
-   - Presence or nerve (taunt, command, intimidate, distract): sometimes **EMP**.
-   - Wild fluke (a desperate ricochet, kicking loose a chandelier): rarely **LCK**.
+   - Heavy or forceful (wrestle, smash, cleave): usually Might.
+   - Fast or precise (finesse blades, bows, thrown knives, quick shots): usually Reflex.
+   - Clever or technical (aiming for a joint in the armour, gadgets, tactical tricks, spells): usually Intellect.
+   - Presence or nerve (taunt, command, intimidate, distract): sometimes Empathy.
+   - Wild fluke (a desperate ricochet, kicking loose a chandelier): rarely Luck.
 2. **The defender** rolls under the attribute that matches how they answer the threat:
-   - Dodge or duck clear: usually **REF**.
-   - Parry, block, or brace against the blow: usually **MGT**.
-   - Use cover, angles, or timing: usually **INT**.
-   - Sheer fortune (a misfire, a loose floorboard, a freak deflection): sometimes **LCK**.
-   - Hold your nerve against intimidation, feints, or demands to yield: sometimes **EMP**.
+   - Dodge or duck clear: usually Reflex.
+   - Parry, block, or brace against the blow: usually Might.
+   - Use cover, angles, or timing: usually Intellect.
+   - Sheer fortune (a misfire, a loose floorboard, a freak deflection): sometimes Luck.
+   - Hold your nerve against intimidation, feints, or demands to yield: sometimes Empathy.
 3. **If the attacker wins**, damage equals **1 + weapon edge + 1 per full 5 points of attacker margin - armour soak**, to a minimum of **1**.
 4. **A natural 1 on the attack** ignores all armour soak and adds **+1 damage**.
 
@@ -251,9 +251,9 @@ Not every blow aims to draw blood. To disarm a duellist, shove someone off a pie
 
 **Examples (non-lethal combat goals):**
 
-> *Long shot:* You snap off a wild ricochet (attack with LCK) to cut the portcullis rope. On a win, the iron gate slams shut between you and the hounds; on a loss, it stays raised and Pressure ticks up.
+> *Long shot:* You snap off a wild ricochet (attack with Luck) to cut the portcullis rope. On a win, the iron gate slams shut between you and the hounds; on a loss, it stays raised and Pressure ticks up.
 >
-> *Stand-down:* You step into the lantern light and order the watchmen to lay down their halberds (attack with EMP) while your companion keeps a bow drawn from the balcony. On a win, they drop steel and back off; on a loss, they rush you or blow the alarm horn.
+> *Stand-down:* You step into the lantern light and order the watchmen to lay down their halberds (attack with Empathy) while your companion keeps a bow drawn from the balcony. On a win, they drop steel and back off; on a loss, they rush you or blow the alarm horn.
 
 ### 6.1 Weapon edges (suggested)
 
@@ -278,7 +278,7 @@ Armour soak subtracts from incoming damage point for point. Attacker margin push
 
 > You hit an NPC guard with a blade (edge +1) at margin +9 against mail (soak 2).<br>
 > Nine holds one full 5, so damage is 1 (base) + 1 (edge) + 1 (margin) - 2 (soak) = **1**.<br>
-> At margin +10 (e.g., with +1 LCK nudge) it would have been 2. A weak jab at margin +2 still deals the minimum 1.
+> At margin +10 (e.g., with a +1 Luck nudge) it would have been 2. A weak jab at margin +2 still deals the minimum 1.
 
 ---
 
@@ -288,7 +288,7 @@ Armour soak subtracts from incoming damage point for point. Attacker margin push
 
 ![](../../assets/art/ss_item_carry_limit.png){.wrap-left width=2in}
 
-You can carry **six substantial items** (weapons, armour, heavy packs, lanterns, bulky toolkits) without slowing down. Hauling more than six imposes Disadvantage on agility tests (usually REF). Small pocket odds and ends (chalk, keys, flint, folded notes) do not count against your limit.
+You can carry **six substantial items** (weapons, armour, heavy packs, lanterns, bulky toolkits) without slowing down. Hauling more than six imposes Disadvantage on agility tests (usually Reflex). Small pocket odds and ends (chalk, keys, flint, folded notes) do not count against your limit.
 
 **Wealth (0–4).** Coins, credits, and daily rations sit outside the carry limit. Rather than counting every copper piece, the party (or each hero) tracks a single **Wealth** score from **0 (Broke)** to **4 (Rich)**, starting at **2 (Steady)** unless the Custodian or skin sets a harsher or grander tone (barter settings like *Clanfire* set it aside altogether). Ignore petty purchases. When a big outlay matters, the Custodian names its cost tier (0–4): meet or beat the tier to buy it (major outlays drop Wealth by 1), or roll a **Luck test** to scrape it together if you fall short. Flashing Wealth 3 or higher in public invites Pressure or unwanted attention. See the *Custodian’s Almanac* (Toolkit, Part II H) for the full table and rules.
 

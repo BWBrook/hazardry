@@ -288,7 +288,7 @@ Building a foe takes thirty seconds and three steps:
 **Two ready examples:**
 
 - **Tunnel Brute (Elite 12):** MGT 12, REF 8, STM 5; edge +1 iron-shod club, soak 1 hide; on a hit it may drag the victim 5 m back into the dark.
-- **Cave Bear (Monster 14, large):** MGT 14, REF 8, STM 7; edge +2 maul, soak 1 thick fur; whenever an attacker rolls a natural 20 against it, the bear counter-swipes for 1 STM.
+- **Cave Bear (Monster 14, large):** MGT 14, REF 8, STM 7; edge +2 maul, soak 1 thick fur; whenever an attacker rolls a natural 20 against it, the bear counter-swipes for 1 Stamina.
 
 ### D. Fatal harm (one-line universal override)
 

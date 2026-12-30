@@ -9,7 +9,7 @@ Layer this skin over the *Hazardry* core rules; everything not changed below fol
 
 *Rust & Domes* plays under cracked plexi-vaults, whining oxygen scrubbers, and security cameras that only blink out when someone pays off the right foreman. Out along the Olympus mag-rail, Perihelion Mining Corporation owns the air, Syndicate crews own the loading docks, and freelance crews survive on salvage runs, crooked data-heists, and knowing which bulkhead seals still hold pressure.
 
-Suggested creation tone: **standard (6 build points)** for battered, resourceful frontier hands.
+In *Rust & Domes*, adventurers are **Colonists** and the Custodian is the **Controller**, watching the dome sensors and deciding which bulkhead jams next. Suggested creation tone: **standard (6 build points)** for battered, resourceful frontier hands.
 
 ---
 
@@ -27,7 +27,7 @@ Suggested creation tone: **standard (6 build points)** for battered, resourceful
 
 **Core reminder:** natural 1s always succeed and natural 20s always fail; neither can be nudged.
 
-### Luck (LCK)
+### Luck
 
 Your tokens are scuffed metal cred-chits, spent just like Luck tokens to nudge dice 1 point per chit (they stand for fortune, not cash).
 
@@ -64,7 +64,7 @@ Shattered ribs or vacuum-burn demand fresh med-gel, cheap chrome grafts, or a lo
 
 ### Burden and credits
 
-Carry up to six substantial items (long guns, bulky diagnostic kits, sealed salvage canisters); hauling more gives Disadvantage on **DEF** tests.
+Carry up to six substantial items (long guns, bulky diagnostic kits, sealed salvage canisters); hauling more gives Disadvantage on Defence tests.
 
 Use core **Wealth** (*Credits*). Flashing Wealth 3 or higher in a frontier dome puts you on Syndicate footpads’ shopping lists and flags Corp-Sec’s audit screens fast.
 
@@ -74,12 +74,12 @@ Use core **Wealth** (*Credits*). Flashing Wealth 3 or higher in a frontier dome 
 
 Hard vacuum, cobalt dust storms, and stray solar flares have left a small fraction of Martian colonists as low-grade **M-field sensitives**. Being sensitive is a tag, *M-field sensitive* (**2 build points**; *Adventurer’s Manual* 2.6). Instead of granting Advantage, the tag unlocks the four powers below, each paid for when triggered.
 
-Psionics run straight off **Mind (MND)** beside pistols and deck-jacks, using the same d20 and risking Heat.
+Psionics run straight off Mind beside pistols and deck-jacks, using the same d20 and risking Heat.
 
 | Step | Rule |
 |--|------|
 | **Cost** | Pay on activation: **1 Stamina** (nosebleed, neural jolt) or **1 Luck token**. |
-| **Activate** | Test **MND**, nudging with Luck as normal. Against a resisting target, roll an opposed test. |
+| **Activate** | Test Mind, nudging with Luck as normal. Against a resisting target, roll an opposed test. |
 | **On success** | The power fires (see table below). High margin stretches range, force, or subtlety at the Controller’s call. |
 | **On failure** | Your spike lights up corporate telemetry: mark **+1 Heat**, and your next psionic test this scene takes Disadvantage. |
 
@@ -110,7 +110,7 @@ A **risky test** is any roll where failure shifts the job for the worse (gunfire
 | 1 | Blue flicker | Cosmetic: whispered tips, routine badge scans |
 | 2 | Yellow | Disadvantage on black-market dealing |
 | 3 | Orange | Bounty posted; fixers and bartenders turn icy |
-| 4 | Red | Cameras everywhere: each risky test a character attempts marks **+1 Heat**, even on success; dome hatches start locking |
+| 4 | Red | Cameras everywhere: each risky test a colonist attempts marks **+1 Heat**, even on success; dome hatches start locking |
 | 5 **Crisis** | Crimson alert | Trigger a Heat crisis, then reset Heat to **0** |
 
 **Mark +1 Heat** for botched covert ops, public gunfire, traced network hacks, or loud media leaks.
@@ -132,17 +132,15 @@ A **risky test** is any roll where failure shifts the job for the worse (gunfire
 
 ## Controller’s Dossier (Custodian-facing rules)
 
-On Mars, the Custodian is called the **Controller**, the voice watching the dome sensors and deciding which bulkhead jams next.
-
 ### Red-dust voice
 
-Think hard-boiled detective fiction filmed through a scratched faceplate on Olympus Mons: iron-red dust devils racing along elevated mag-rails, thruster exhaust staining a butterscotch sky, rusted gantries humming in thin air. The corporations are bloated carrion birds, yet genuine awe still hides out in the dead survey domes.
+Think hard-boiled detective fiction filmed through a scratched faceplate on Olympus Mons: iron-red dust devils racing along elevated mag-rails, thruster exhaust staining a butterscotch sky, rusted gantries humming in thin air. The corporations pick every dome clean like carrion birds, yet a crew can still stumble onto genuine wonder out in the dead survey vaults.
 
 **Sample opening:**
 
 > The inner airlock cycles with a dry metallic cough. Fine red grit skitters across the grated deck. Somewhere three levels up, an oxygen chime tings monotonously.
 
-When the crew loses a fight or botches a heist, turn defeat into uglier work: penal mining shafts, crushing debt, blackmail tapes, or a cheap compliance chip behind the ear. Save death for moments that truly sting.
+When the crew loses a fight or botches a heist, turn defeat into uglier work: penal mining shafts, crushing debt, blackmail tapes, or a cheap compliance chip behind the ear. Save death for the end of a bad run, or a crewmate who chooses to hold a failing bulkhead.
 
 ### Ready Martian map (optional frontier spine)
 
@@ -170,7 +168,7 @@ Stat any of these on the fly with the Almanac’s threat tiers:
 
 ### Running the job
 
-Open every scene with one gritty detail (sand grinding in a visor seal, cold antiseptic med-gel, ozone crackling off a spliced panel), drive straight into a hard choice, and leave them staring at a fork.
+Open every scene with one gritty detail (sand grinding in a visor seal, cold antiseptic med-gel, ozone crackling off a spliced panel), drive straight into trouble, and leave the crew with a hard choice.
 
 Tag places by dome and block (`HW-01`, `MJ-A2`) and keep a four-line job sheet behind your screen: payout, debts, Heat triggers, and who got hurt. Black-box flight recorders and corrupted badge logs make handy clues when a crew loses the scent.
 
@@ -180,7 +178,7 @@ Reward creative improvising: blasting fire-suppression foam onto a plasma arc or
 
 Milestones hit every 3–4 perilous or significant scenes: wrapping a heist, surviving an outer-basin storm, or cracking a corporate cover-up.
 
-Hand out tangible edges: a stamped PMC salvage permit (once: ignore +1 Heat from one trigger), a Dome Elder’s owed favour (once: Advantage on a social test), a pre-collapse alloy blade (+1 edge), a dead-drop med-and-gear locker (refill your Luck pool mid-job), or a burned scrambler key (Advantage on your next SKL intrusion).
+Hand out tangible edges: a stamped PMC salvage permit (once: ignore +1 Heat from one trigger), a Dome Elder’s owed favour (once: Advantage on a social test), a pre-collapse alloy blade (+1 edge), a dead-drop med-and-gear locker (refill your Luck pool mid-job), or a burned scrambler key (Advantage on your next Skill intrusion).
 
 ### Controller moves
 
@@ -196,13 +194,13 @@ When the red dust starts biting:
 
 ### Luck guidance
 
-Call for **“Test your Luck!”** when red tape, a flaky airlock seal, or an unmarked supply crate decides the twist. Keep it to one or two calls per session; Mars is ruthless, but its shouldn't be a roulette wheel.
+Call for **“Test your Luck!”** when red tape, a flaky airlock seal, or an unmarked supply crate decides the twist. Keep it to one or two calls per session; Mars is ruthless, yet it shouldn’t be a roulette wheel.
 
 > *Use this dossier like a smuggler’s chart: spill cheap coffee on it, cross out dead jobs, and ink new debts in the margin.*
 
 \clearpage
 
-## Active operatives
+## Active colonists
 
 ### Tom Calder (Spacer)
 
@@ -211,8 +209,8 @@ Call for **“Test your Luck!”** when red tape, a flaky airlock seal, or an un
 *Grounded shuttle pilot stranded three domes past his last paycheque; covers deep cynicism with a smooth crooked grin and knows every foreman worth bribing between Hearthwell and the Junction.*<br>
 Creation: standard budget (6 build points; used 6)<br>
 ATK 10 | DEF 10 | SKL 10 | MND 13 | LCK 9/9 | STM 4/4<br>
-Laser carbine (+2 edge at range; Disadvantage on ATK in melee), handgun +1, kevlar liner (soak 1), omni-tool (Advantage on SKL tests to repair or hack when you have access), mixed ammo, battered cred-chits.<br>
-Tag: *Streetwise* (Advantage on MND tests with criminals and dock-bosses).
+Laser carbine (+2 edge at range; Disadvantage on Attack in melee), handgun +1, kevlar liner (soak 1), omni-tool (Advantage on Skill tests to repair or hack when you have access), mixed ammo, battered cred-chits.<br>
+Tag: *Streetwise* (Advantage on Mind tests with criminals and dock-bosses).
 
 ### Miira Nix (Hacker)
 
@@ -221,7 +219,7 @@ Tag: *Streetwise* (Advantage on MND tests with criminals and dock-bosses).
 *Unflappable network intruder raised in Hearthwell’s maintenance shafts who prefers rewriting a door’s firmware to trading gunshots; keeps a locked crash-pad behind an old condenser bank.*<br>
 Creation: standard budget (6 build points; used 6)<br>
 ATK 8 | DEF 8 | SKL 14 | MND 12 | LCK 8/8 | STM 5/5<br>
-Datapad & probes (Advantage on SKL tests to hack secured systems once connected), light sidearm +1, work suit (soak 0), ration pack, hoarded cred-chits.
+Datapad & probes (Advantage on Skill tests to hack secured systems once connected), light sidearm +1, work suit (soak 0), ration pack, hoarded cred-chits.
 
 ---
 

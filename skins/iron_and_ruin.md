@@ -7,9 +7,9 @@
 
 Layer this skin atop the *Hazardry* core rules; anything unstated here follows the core book.
 
-*Iron & Ruin* is built for tales of fierce outlanders, crumbling river kingdoms, jewel-eyed idols, and sorcery that always demands a toll. Heroes carve their own fate with steel and nerve, yet the dead gods, serpent cults, and things beneath the ziggurat, mark debts.
+*Iron & Ruin* is built for tales of fierce outlanders, crumbling river kingdoms, jewel-eyed idols, and sorcery that always demands a toll. Heroes carve their own fate with steel and nerve, yet the dead gods, serpent cults, and things beneath the ziggurat mark debts.
 
-Suggested creation tone: **pulp (12 build points)**.
+In *Iron & Ruin*, adventurers are **Heroes** and the Custodian is the **Chronicler**. Suggested creation tone: **pulp (12 build points)**.
 
 ---
 
@@ -29,7 +29,7 @@ Suggested creation tone: **pulp (12 build points)**.
 
 Your tokens are drilled wolf-teeth strung on leather, spent just as Luck tokens to nudge dice 1 point per tooth.
 
-When fate alone decides whether the ceiling beam holds or the viper strikes first, the Custodian calls out: **“Test your Fortune!”** Roll under your current wolf-teeth.
+When fate alone decides whether the ceiling beam holds or the viper strikes first, the Chronicler calls out: **“Test your Fortune!”** Roll under your current wolf-teeth.
 
 A night beside a warm tavern hearth restores 1 token, and a milestone refills your pouch. Stolen temple amulets or a desperate blessing from a road-shrine may restore more.
 
@@ -71,10 +71,10 @@ Steel is dependable; spells are treacherous. Almost any dark marvel can be attem
 
 | Tier | Example intent | Roll | Cost on success | Cost on failure |
 |--|-----|-----|-----|-----|
-| **Whisper** | Strike a flame, knit a shallow cut, embitter a cup of mead | Test WIL; may nudge with Fortune | None | Fizzles harmlessly (no Doom) |
-| **Weave** | Hurl a lance of fire, fog a guard’s mind, step unseen for a heartbeat | Test WIL; may nudge with Fortune | Spend 1 Fortune token or lose 1 Stamina | +1 Doom |
-| **Wrack** | Rend an iron gate, summon forth a shadow hound, freeze a river ford | Test WIL (no Fortune nudges) | +1 Doom, even on success | +2 Doom and a backlash (Custodian rolls or picks) |
-| **Wyrd** | Erase a city’s memory, call down a storm-god’s spear | Mark +3 Doom upfront, then test WIL (no Fortune nudges); natural 1 is legend | The feat echoes across an age | The Custodian’s worst, plus an immediate backlash |
+| **Whisper** | Strike a flame, knit a shallow cut, embitter a cup of mead | Test Will; may nudge with Fortune | None | Fizzles harmlessly (no Doom) |
+| **Weave** | Hurl a lance of fire, fog a guard’s mind, step unseen for a heartbeat | Test Will; may nudge with Fortune | Spend 1 Fortune token or lose 1 Stamina | +1 Doom |
+| **Wrack** | Rend an iron gate, summon forth a shadow hound, freeze a river ford | Test Will (no Fortune nudges) | +1 Doom, even on success | +2 Doom and a backlash (Chronicler rolls or picks) |
+| **Wyrd** | Erase a city’s memory, call down a storm-god’s spear | Mark +3 Doom upfront, then test Will (no Fortune nudges); natural 1 is legend | The feat echoes across an age | The Chronicler’s worst, plus an immediate backlash |
 
 #### Backlash table (d6)
 
@@ -95,7 +95,7 @@ Steel is dependable; spells are treacherous. Almost any dark marvel can be attem
 
 1. Name the desired marvel and agree its tier.
 2. Check the current Doom track: any active step penalties apply to this cast.
-3. Pay any upfront price (Wyrd’s +3 Doom), then test **WIL**. Fortune may nudge a Whisper or Weave, never a Wrack or Wyrd.
+3. Pay any upfront price (Wyrd’s +3 Doom), then test Will. Fortune may nudge a Whisper or Weave, never a Wrack or Wyrd.
 4. Pay the tier’s success or failure cost, including any backlash, and describe the fallout.
 5. If the cast pushed Doom to 5 or higher, resolve one Doom crisis after the spell finishes, then reset Doom to 0 with nothing carried over. Any spell backlash still strikes separately.
 
@@ -106,7 +106,7 @@ Steel is dependable; spells are treacherous. Almost any dark marvel can be attem
 - **Wrack:** story-shakers; even victory scorches the caster.
 - **Wyrd:** kingdom-breakers; Doom collects in full and history cracks.
 
-A natural 1 ignores armour soak as usual and lands with double narrative force. A natural 20 fails outright, and the Custodian may add +1 Doom if the bargain turned foul.
+A natural 1 ignores armour soak as usual and lands with double narrative force. A natural 20 fails outright, and the Chronicler may add +1 Doom if the bargain turned foul.
 
 *Sorcery is a bargain with things that exact harsh tolls. Spend Doom like stolen coin, yet remember the collector always knocks before dawn.*
 
@@ -116,7 +116,7 @@ A natural 1 ignores armour soak as usual and lands with double narrative force. 
 
 Doom tracks the rot of dark magic and the attention of old powers. The whole party shares one 0–5 fuse; at 5, disaster breaks and Doom resets to 0.
 
-| Step | Portent | Custodian twist |
+| Step | Portent | Chronicler twist |
 |-|---|-----|
 | 0 | Calm | None |
 | 1 | Whispers | Cosmetic omens |
@@ -134,7 +134,7 @@ Clear Doom through a temple purification, a sacrificial pyre, burning a prized r
 | 1 | Demon grip: lose control of your body for one scene. |
 | 2 | Soul scar: lose 1 Stamina and take an unsettling physical mark. |
 | 3 | Eldritch eruption: dark force blasts everyone nearby. |
-| 4 | Mind shatter: Disadvantage on the key roll of the next perilous scene, chosen by the Custodian. |
+| 4 | Mind shatter: Disadvantage on the key roll of the next perilous scene, chosen by the Chronicler. |
 | 5 | Curse brand: cultists and hounds scent you across leagues. |
 | 6 | Roll twice and apply both. |
 
@@ -199,8 +199,8 @@ Heavy axe +1, tattered mail (soak 1), notched shield (once per combat: Advantage
 *Cold-eyed former temple scribe driven out of the river citadels with forbidden sigils still inked along her ribs; knows precisely what the dark powers charge, and pays anyway when her back presses against a wall.*<br>
 Creation: pulp budget (12 build points; used 12)<br>
 BRN 6 | AGI 9 | CUN 15 | WIL 14 | FOR 10/10 | STM 4/4<br>
-*Whispering Flame* (Weave: test WIL; on a success, spend 1 Fortune token or lose 1 Stamina; on a failure, +1 Doom).<br>
-Ritual dagger (brandish: on an opponent’s failed WIL test, they take Disadvantage for 1 turn), scrolls, incense bundle.
+*Whispering Flame* (Weave: test Will; on a success, spend 1 Fortune token or lose 1 Stamina; on a failure, +1 Doom).<br>
+Ritual dagger (brandish: on an opponent’s failed Will test, they take Disadvantage for 1 turn), scrolls, incense bundle.
 
 ---
 

@@ -9,7 +9,7 @@ Layer this skin over the *Hazardry* core rules; everything unstated here follows
 
 *Time Odyssey* smells of hot machine oil, ozone, and leather-bound field journals. You step out of a walnut-and-brass chronal engine into Miocene fern-swamps, gaslit London alleys, or crimson beaches under a dying sun, armed with a pocket revolver, a brass sextant, and the chilling knowledge that history has no particular wish to keep you alive.
 
-Suggested creation tone: **pulp (12 build points)**, fitting bold explorers and eccentric inventors.
+In *Time Odyssey*, adventurers are **Time Travellers** and the Custodian is the **Horologist**. Suggested creation tone: **pulp (12 build points)**, fitting bold explorers and eccentric inventors.
 
 ---
 
@@ -31,7 +31,7 @@ Suggested creation tone: **pulp (12 build points)**, fitting bold explorers and 
 
 Your tokens are machined brass cogs kept in a waistcoat pocket, spent just like Luck tokens to move any roll 1 point per cog.
 
-When blind fortune or an improbable fluke settles the moment, the Custodian calls out: **“Test your Ingenuity!”** Roll under the cogs you still hold.
+When blind fortune or an improbable fluke settles the moment, the Horologist calls out: **“Test your Ingenuity!”** Roll under the cogs you still hold.
 
 A decent night’s rest restores 1 cog, and a milestone refills your pocket; a paradoxical windfall or strange future tonic may restore more.
 
@@ -63,7 +63,7 @@ Tampering with history strains the fabric of the century.
 
 Call for an **Anomaly test** whenever uncertainty collides with historical stakes: altering a known watershed, crossing paths with your own earlier self, forcing the chronal engine mid-crisis, or defying a fixed point in time.
 
-- Test **INT** for disciplined calculation, or **Ingenuity** for a wild lateral leap (rolling under your current cogs, as on any Luck test).
+- Test Intellect for disciplined calculation, or Ingenuity for a wild lateral leap (rolling under your current cogs, as on any Luck test).
 - On a miss, mark **+1 Anomaly**.
 - At **5 Anomaly**, roll on the crisis table below, then reset Anomaly to **0**.
 
@@ -76,8 +76,8 @@ One test settles one intervention. Re-checking the same logarithm tables or yank
 | 1 | Memory fracture: forget the previous scene until someone reminds you. |
 | 2 | Equipment sublimates: one prized tool dissolves into drifting frost. |
 | 3 | Rip current: the party is flung d6 x 1,000 years off its target date. |
-| 4 | Temporal echo: a hostile duplicate of a PC steps out of the mist. |
-| 5 | Reality blur: Disadvantage on the key roll of the next perilous scene, chosen by the Custodian. |
+| 4 | Temporal echo: a hostile duplicate of a time traveller steps out of the mist. |
+| 5 | Reality blur: Disadvantage on the key roll of the next perilous scene, chosen by the Horologist. |
 | 6 | Roll twice and apply both. |
 
 ### Burden and era currency
@@ -90,7 +90,7 @@ Core **Wealth** still holds, yet its form changes with the calendar: Victorian s
 
 \clearpage
 
-## Horologist's Edicts (Custodian-facing rules)
+## Horologist’s Edicts (Custodian-facing rules)
 
 ### Narrative voice
 
@@ -112,9 +112,9 @@ Let consequences arrive in the wrong century. Plucking a single glowing orchid f
 
 Milestones arrive on the core rhythm, every 3–4 perilous or significant scenes: surviving a paradox cascade, cataloguing an unknown prehistoric beast, or brokering peace between two epochs.
 
-Wrap every boon inside an expedition story: a future-alloy cane sword (+1 edge), Royal Society patent royalties (+1 Wealth), an Eocene amber specimen worth 3 recovered Ingenuity cogs at a London auction, a crystal earpiece granting Advantage on one INT test per session, or a companion’s stubborn trust granting a single EMP reroll.
+Wrap every boon inside an expedition story: a future-alloy cane sword (+1 edge), Royal Society patent royalties (+1 Wealth), an Eocene amber specimen worth 3 recovered Ingenuity cogs at a London auction, a crystal earpiece granting Advantage on one Intellect test per session, or a companion’s stubborn trust granting a single Empathy reroll.
 
-### Custodian moves
+### Horologist moves
 
 When deep time turns hostile:
 
@@ -134,7 +134,7 @@ Call for **“Test your Ingenuity!”** when pure chance or blind coincidence go
 
 Label scenes and divergent branches on a rough scrap-paper timeline: `1890A`, `9000B`, `2MyrC`.
 
-Reward careful explorers: whenever players consult their own field notes, maps, or sketches to untangle a contradiction, grant Advantage on the INT or ING test.
+Reward careful explorers: whenever players consult their own field notes, maps, or sketches to untangle a contradiction, grant Advantage on the Intellect or Ingenuity test.
 
 In this world, the clock runs forward only; paradox leaves its receipt in scars, missing friends, and rising Anomaly.
 
@@ -149,7 +149,7 @@ In this world, the clock runs forward only; paradox leaves its receipt in scars,
 *Ink-stained London engineer with singed cuffs, reckless curiosity, and a pocket full of spare brass gears; happier sketching a Devonian shoreline under fire than dining at the Royal Society.*<br>
 Creation: pulp budget (12 build points; used 12)<br>
 PRW 11 | REF 9 | INT 14 | EMP 7 | ING 13/13 | STM 5/5<br>
-Pocket revolver +1 (close range), brass goggles (Advantage on sight-based REF tests), field notebook (Advantage on INT tests for deduction), tool-roll, mixed-era coins.
+Pocket revolver +1 (close range), brass goggles (Advantage on sight-based Reflex tests), field notebook (Advantage on Intellect tests for deduction), tool-roll, mixed-era coins.
 
 ### Nyra (Far-Future Companion)
 

@@ -1,4 +1,4 @@
-<!-- SINEW_PROMPT_METADATA {"body_sha256":"ef9b6184756bdccb45f9afd6ae0cfabb4385062e1a916098dfc632a85c7864f6","campaign":"examples/campaign_demo","campaign_sources":["examples/campaign_demo/campaign.yaml","examples/campaign_demo/state/characters/grak.yaml","examples/campaign_demo/state/characters/tarra.yaml","examples/campaign_demo/state/checkpoints/last.md","examples/campaign_demo/state/logs/session_001.md","examples/campaign_demo/state/memory/hidden_scenario.md","examples/campaign_demo/state/memory/session_001.yaml","examples/campaign_demo/state/trackers/session.yaml"],"fingerprint":"3c22d3d84efb3f4229025bdd5ab3be9abbd16e6749e91190f867a8ea481d541d","keep_art":false,"mode":"agent","profile":"compact","schema_version":1,"sections":[],"skin":"clanfire","sources":{"VERSION":"40b8eb4000a913a7791090535f291d3d369874162a89ef3c9e3d4e887a1b9e79","examples/campaign_demo/campaign.yaml":"0af33738ea045ad66eb5894f6b3e119d6c7b91f70db6a4071a8587b31f63f049","examples/campaign_demo/state/characters/grak.yaml":"c139f0c82aeb7dfab0502a1a92dda71e2bd91fc3ce4a260f4a37ef843b5a0b88","examples/campaign_demo/state/characters/tarra.yaml":"442dd6b1491c07d52fbc4d610ad1329a33ae6b894f10371ddd806b2b6f2a6a34","examples/campaign_demo/state/checkpoints/last.md":"8f5e73ba951d59cf421ad380ce5724a539e4d9ccb3e88ae3621d5093dcef7210","examples/campaign_demo/state/logs/session_001.md":"ed7c6323d58e2bca9c074fc2916e8177fe49d3325244f0d239ac5a151832a9fe","examples/campaign_demo/state/memory/hidden_scenario.md":"df149554e7f0cadd9b59f7d3c38699ebe07507eda6db5fe1338eeb88730d4989","examples/campaign_demo/state/memory/session_001.yaml":"c38c49726bb40c206a03d190ba204f4c933d9fe4b4bb69ee0cbfa5e6b87cabdd","examples/campaign_demo/state/trackers/session.yaml":"cf62d8a11e6b6c6b743e72ae5fc307736d03b2719e9fefa4d362c2797430c5bb","manifest.yaml":"d5310d8d68082aee2867c32751add18d45bc3501e78460030352aaea9fef7b54","prompts/agent/starter_prompt.md":"a328faa9527b0fecd98b128e97ccf4d8e48283b019b271d9ba871db894d29881","rules/core/adventurers_manual.md":"3e75a36fe7bb43eb601e990a247db7d33a2ee79616cc1d2606d6da3024da4d63","rules/core/custodians_almanac.md":"3dcc2cf20ca2a99c1416a4bbbba9ba5f8f190edf6134bd701bb973ab344f78ce","rules/quickstart.md":"c1aaa04c60e11b91ab73d72ddcd0dc5730d47ded84d3c279daaa1b6054daed6d","skins/clanfire.md":"97b11ed7d9714f7bb5c6cf296e4b2d9703d87658c627dadbf634b8510bd46b76","tools/build_prompt.py":"add5f69ba492226cb26f14573b1ea22bc068a0bc1a38fffd2d1d890f43ecd5a9","tools/resume_pack.py":"6a2aa1846eda119bef1967c540dd15100e054babecc8257cda135fa1ed03b15f"}} -->
+<!-- SINEW_PROMPT_METADATA {"body_sha256":"aac9d7f4f84224d09ef81d11fe55f2893b5d5e5e573133e2c3eae45c65058b6a","campaign":"examples/campaign_demo","campaign_sources":["examples/campaign_demo/campaign.yaml","examples/campaign_demo/state/characters/grak.yaml","examples/campaign_demo/state/characters/tarra.yaml","examples/campaign_demo/state/checkpoints/last.md","examples/campaign_demo/state/logs/session_001.md","examples/campaign_demo/state/memory/hidden_scenario.md","examples/campaign_demo/state/memory/session_001.yaml","examples/campaign_demo/state/trackers/session.yaml"],"fingerprint":"337daee0168a124e9480bcfbbdafe91db8617cf6810362d629c4664fd963cac2","keep_art":false,"mode":"agent","profile":"compact","schema_version":1,"sections":[],"skin":"clanfire","sources":{"VERSION":"40b8eb4000a913a7791090535f291d3d369874162a89ef3c9e3d4e887a1b9e79","examples/campaign_demo/campaign.yaml":"0af33738ea045ad66eb5894f6b3e119d6c7b91f70db6a4071a8587b31f63f049","examples/campaign_demo/state/characters/grak.yaml":"c139f0c82aeb7dfab0502a1a92dda71e2bd91fc3ce4a260f4a37ef843b5a0b88","examples/campaign_demo/state/characters/tarra.yaml":"442dd6b1491c07d52fbc4d610ad1329a33ae6b894f10371ddd806b2b6f2a6a34","examples/campaign_demo/state/checkpoints/last.md":"8f5e73ba951d59cf421ad380ce5724a539e4d9ccb3e88ae3621d5093dcef7210","examples/campaign_demo/state/logs/session_001.md":"ed7c6323d58e2bca9c074fc2916e8177fe49d3325244f0d239ac5a151832a9fe","examples/campaign_demo/state/memory/hidden_scenario.md":"df149554e7f0cadd9b59f7d3c38699ebe07507eda6db5fe1338eeb88730d4989","examples/campaign_demo/state/memory/session_001.yaml":"c38c49726bb40c206a03d190ba204f4c933d9fe4b4bb69ee0cbfa5e6b87cabdd","examples/campaign_demo/state/trackers/session.yaml":"cf62d8a11e6b6c6b743e72ae5fc307736d03b2719e9fefa4d362c2797430c5bb","manifest.yaml":"d5310d8d68082aee2867c32751add18d45bc3501e78460030352aaea9fef7b54","prompts/agent/starter_prompt.md":"a328faa9527b0fecd98b128e97ccf4d8e48283b019b271d9ba871db894d29881","rules/core/adventurers_manual.md":"3178ea827ec7ad0770798b592ed843c6361d7938326c1592cc27cd22889bbaea","rules/core/custodians_almanac.md":"1df99f6f36f9e510f2374337e028ed1535b6c214c8677c2a28fc87bb9ea524bc","rules/quickstart.md":"7b779f4b38462bd33ea8905b5caf9dabcf385758288e6a8fb98842b7ac2a539a","skins/clanfire.md":"397ff890ed63dd55b6361ae43c457d25cfcdd710eb342d9bcb48d75432b9831e","tools/build_prompt.py":"add5f69ba492226cb26f14573b1ea22bc068a0bc1a38fffd2d1d890f43ecd5a9","tools/resume_pack.py":"6a2aa1846eda119bef1967c540dd15100e054babecc8257cda135fa1ed03b15f"}} -->
 # Hazardry — Clanfire Custodian
 
 You run Hazardry with the player. Use concrete second-person adventure prose, short scenes, and meaningful choices; freeform action is always welcome. This prompt contains private Custodian material. Share only narration, stated stakes, public roll results, and the player's options.
@@ -34,9 +34,9 @@ Roll under your score, count the margin, burn Luck on close calls, and watch Pre
     - `INT`: Intellect (knowledge, planning, systems)
     - `EMP`: Empathy (social sense, resolve, rapport)
     - `LCK`: Luck (tokens; also rolled when sheer fate decides)
-- *Stamina (health).* Damage reduces Stamina. At 0 STM you collapse.
+- *Stamina (health).* Damage reduces Stamina. At 0 Stamina you collapse.
   - Typical weapons add edge: 0 / +1 / +2.
-  - Once per safe pause, a short rest restores 1 STM, or good care restores 2 (up to max).
+  - Once per safe pause, a short rest restores 1 Stamina, or good care restores 2 (up to max).
 - *Luck pool (tokens).* Your Luck score sets your token pool.
   - When sheer chance decides, roll under your current tokens, counted before nudging that roll; every spent token makes later Luck tests harder.
   - Spend tokens after seeing the roll (both dice, if opposed) to nudge either die by 1 per token, within 1-20. Natural 1s and 20s are locked, and nudging cannot create them.
@@ -115,6 +115,8 @@ Lay this skin over the *Hazardry* core rules; everything not changed below follo
 
 Because coins and markets do not exist here, set the core Wealth track aside. Trade runs on meat, good flint cores, sinew, ochre, and blood-debts.
 
+In *Clanfire*, adventurers are **Hunters** (clansfolk of the band) and the Custodian is the **Fire-Keeper**.
+
 ---
 
 ## Hunter’s Mark (Adventurer-facing rules)
@@ -135,7 +137,7 @@ Because coins and markets do not exist here, set the core Wealth track aside. Tr
 
 Your Luck tokens are carved bone beads strung on sinew, spent just like Luck tokens: after seeing a roll, spend beads to move the die 1 point per bead.
 
-When sheer chance or raw gut feeling decides a moment, the Custodian calls out: **“Test your Instinct!”** Roll under your current beads. An empty pouch leaves a hunter bare to the ice: only a natural 1 succeeds.
+When sheer chance or raw gut feeling decides a moment, the Fire-Keeper calls out: **“Test your Instinct!”** Roll under your current beads. An empty pouch leaves a hunter bare to the ice: only a natural 1 succeeds.
 
 Warming by the clan hearth restores 1 bead, and a milestone refills the cord. Spirit visions, trance rites, and ancestral blessings may bring back more.
 
@@ -191,13 +193,13 @@ Pile on more and you take Disadvantage on Fleetness whenever speed, balance, or 
 
 \clearpage
 
-## Shaman’s Fire Circle (Custodian-facing rules)
+## Fire-Keeper’s Circle (Custodian-facing rules)
 
-Keep *Clanfire* grounded in raw sensation: cracked knuckles, wet hide smelling of woodsmoke, frost crusted on beards, the sudden hush before snow. Supernatural powers may truly walk the valley, yet they should announce themselves through omens, strange tracks, and troubled sleep long before anything steps into the firelight.
+Keep *Clanfire* grounded in raw sensation: cracked knuckles, wet hide smelling of woodsmoke, frost crusted on beards, the sudden hush before snow. Supernatural powers may walk the valley, yet they should announce themselves through omens, strange tracks, and troubled sleep long before anything steps into the firelight.
 
 ### Shadow track (Pressure)
 
-| Step | Portent | Custodian levers |
+| Step | Portent | Fire-Keeper levers |
 | -- | ---- | ----- |
 | 0 | Hearth calm | None yet |
 | 1 | Whispering wind | Cosmetic omens |
@@ -216,9 +218,9 @@ Other signs of rising Shadow: coals dying early, a one-eyed cave bear shadowing 
 
 | d6 | Crisis |
 | - | ------- |
-| 1 | Ancestor possession: the Custodian controls one hunter for a scene. |
+| 1 | Ancestor possession: the Fire-Keeper controls one hunter for a scene. |
 | 2 | Withering chill: lose 1 Stamina; a prized tool cracks or shatters. |
-| 3 | Nightmare fugue: Disadvantage on the key roll of the next perilous scene, chosen by the Custodian. |
+| 3 | Nightmare fugue: Disadvantage on the key roll of the next perilous scene, chosen by the Fire-Keeper. |
 | 4 | Blizzard migration: the clan must move camp now or be buried. |
 | 5 | Secret revealed: Sapiens scouts learn where the shelter lies. |
 | 6 | Roll twice and stack both horrors. |
@@ -241,7 +243,7 @@ Let small deeds echo across the winter. Sharing a haunch with Sapiens hunters ma
 
 **Vision Glass (omens):** rare shards of volcanic obsidian that catch forks in the future. Peer into the black edge by firelight and glimpse a sign: a snapped haft, strange boot-prints, green sky-fire.
 
-Once per session, a hunter holding a shard may **Test Instinct** to ask the Custodian one yes/no question about the next scene. You receive a true answer either way; on a failure, mark +1 Shadow.
+Once per session, a hunter holding a shard may test Instinct to ask the Fire-Keeper one yes/no question about the next scene. You receive a true answer either way; on a failure, mark +1 Shadow.
 
 ### Milestone boon seeds (d6)
 
@@ -258,9 +260,9 @@ Milestones land on the core rhythm, every 3–4 perilous or significant scenes: 
 
 Other fitting boons: a flawless core of black flint, mammoth-bone splints, shelter rights to a dry winter cave, an elder’s remembered pass through the peaks, or a dream of warm southern rivers.
 
-### Voice and Custodian moves
+### Voice and Fire-Keeper moves
 
-Keep your sentences short and physical. Wonder lives in a shower of flint sparks and the sudden stillness right before a whiteout.
+Keep your sentences short and physical. Let wonder come from a shower of flint sparks, or the dead hush before a whiteout.
 
 > *The aurora danced, green spears across an ink sky, mocking our flint.*
 
@@ -273,7 +275,7 @@ When the valley pushes back:
 - ancestors demand red ochre at the stone cairn,
 - the mammoth herd swings away from the pass.
 
-> *Guard the coals, Shaman. The winter is long and the wind carries new voices.*
+> *Guard the coals, Fire-Keeper. The winter is long and the wind carries new voices.*
 
 ---
 
@@ -295,7 +297,7 @@ Ochre pouch (ritual mark), sinew cord.
 *Lanky, sharp-eared keeper of the clan hearth who reads incoming storms in her aching joints hours before the sky turns grey, and keeps a scrap of woven southern cloth tucked inside her tunic.*<br>
 Creation: standard budget (6 build points).<br>
 MGT 6 | FLT 8 | CUN 12 | SPR 14 | INS 11/11 | STM 3/3<br>
-Ritual *Ember Dream*: when a rite’s outcome is uncertain, Test Spirit; on failure, mark +1 Shadow.<br>
+Ritual *Ember Dream*: when a rite’s outcome is uncertain, test Spirit; on failure, mark +1 Shadow.<br>
 Senses weather shifts hours ahead; Disadvantage when forced into raw melee.<br>
 Carved bone flute (Advantage when calming beasts), fire-bow drill, herb bundle, scrap of strange cloth from southern strangers.
 

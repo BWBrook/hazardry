@@ -30,9 +30,9 @@ Roll under your score, count the margin, burn Luck on close calls, and watch Pre
     - `INT`: Intellect (knowledge, planning, systems)
     - `EMP`: Empathy (social sense, resolve, rapport)
     - `LCK`: Luck (tokens; also rolled when sheer fate decides)
-- *Stamina (health).* Damage reduces Stamina. At 0 STM you collapse.
+- *Stamina (health).* Damage reduces Stamina. At 0 Stamina you collapse.
   - Typical weapons add edge: 0 / +1 / +2.
-  - Once per safe pause, a short rest restores 1 STM, or good care restores 2 (up to max).
+  - Once per safe pause, a short rest restores 1 Stamina, or good care restores 2 (up to max).
 - *Luck pool (tokens).* Your Luck score sets your token pool.
   - When sheer chance decides, roll under your current tokens, counted before nudging that roll; every spent token makes later Luck tests harder.
   - Spend tokens after seeing the roll (both dice, if opposed) to nudge either die by 1 per token, within 1-20. Natural 1s and 20s are locked, and nudging cannot create them.

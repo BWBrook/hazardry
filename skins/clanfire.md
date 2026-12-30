@@ -11,6 +11,8 @@ Lay this skin over the *Hazardry* core rules; everything not changed below follo
 
 Because coins and markets do not exist here, set the core Wealth track aside. Trade runs on meat, good flint cores, sinew, ochre, and blood-debts.
 
+In *Clanfire*, adventurers are **Hunters** (clansfolk of the band) and the Custodian is the **Fire-Keeper**.
+
 ---
 
 ## Hunter’s Mark (Adventurer-facing rules)
@@ -31,7 +33,7 @@ Because coins and markets do not exist here, set the core Wealth track aside. Tr
 
 Your Luck tokens are carved bone beads strung on sinew, spent just like Luck tokens: after seeing a roll, spend beads to move the die 1 point per bead.
 
-When sheer chance or raw gut feeling decides a moment, the Custodian calls out: **“Test your Instinct!”** Roll under your current beads. An empty pouch leaves a hunter bare to the ice: only a natural 1 succeeds.
+When sheer chance or raw gut feeling decides a moment, the Fire-Keeper calls out: **“Test your Instinct!”** Roll under your current beads. An empty pouch leaves a hunter bare to the ice: only a natural 1 succeeds.
 
 Warming by the clan hearth restores 1 bead, and a milestone refills the cord. Spirit visions, trance rites, and ancestral blessings may bring back more.
 
@@ -89,13 +91,13 @@ Pile on more and you take Disadvantage on Fleetness whenever speed, balance, or 
 
 \clearpage
 
-## Shaman’s Fire Circle (Custodian-facing rules)
+## Fire-Keeper’s Circle (Custodian-facing rules)
 
-Keep *Clanfire* grounded in raw sensation: cracked knuckles, wet hide smelling of woodsmoke, frost crusted on beards, the sudden hush before snow. Supernatural powers may truly walk the valley, yet they should announce themselves through omens, strange tracks, and troubled sleep long before anything steps into the firelight.
+Keep *Clanfire* grounded in raw sensation: cracked knuckles, wet hide smelling of woodsmoke, frost crusted on beards, the sudden hush before snow. Supernatural powers may walk the valley, yet they should announce themselves through omens, strange tracks, and troubled sleep long before anything steps into the firelight.
 
 ### Shadow track (Pressure)
 
-| Step | Portent | Custodian levers |
+| Step | Portent | Fire-Keeper levers |
 | -- | ---- | ----- |
 | 0 | Hearth calm | None yet |
 | 1 | Whispering wind | Cosmetic omens |
@@ -114,9 +116,9 @@ Other signs of rising Shadow: coals dying early, a one-eyed cave bear shadowing 
 
 | d6 | Crisis |
 | - | ------- |
-| 1 | Ancestor possession: the Custodian controls one hunter for a scene. |
+| 1 | Ancestor possession: the Fire-Keeper controls one hunter for a scene. |
 | 2 | Withering chill: lose 1 Stamina; a prized tool cracks or shatters. |
-| 3 | Nightmare fugue: Disadvantage on the key roll of the next perilous scene, chosen by the Custodian. |
+| 3 | Nightmare fugue: Disadvantage on the key roll of the next perilous scene, chosen by the Fire-Keeper. |
 | 4 | Blizzard migration: the clan must move camp now or be buried. |
 | 5 | Secret revealed: Sapiens scouts learn where the shelter lies. |
 | 6 | Roll twice and stack both horrors. |
@@ -143,7 +145,7 @@ Let small deeds echo across the winter. Sharing a haunch with Sapiens hunters ma
 
 **Vision Glass (omens):** rare shards of volcanic obsidian that catch forks in the future. Peer into the black edge by firelight and glimpse a sign: a snapped haft, strange boot-prints, green sky-fire.
 
-Once per session, a hunter holding a shard may **Test Instinct** to ask the Custodian one yes/no question about the next scene. You receive a true answer either way; on a failure, mark +1 Shadow.
+Once per session, a hunter holding a shard may test Instinct to ask the Fire-Keeper one yes/no question about the next scene. You receive a true answer either way; on a failure, mark +1 Shadow.
 
 ### Milestone boon seeds (d6)
 
@@ -160,9 +162,9 @@ Milestones land on the core rhythm, every 3–4 perilous or significant scenes: 
 
 Other fitting boons: a flawless core of black flint, mammoth-bone splints, shelter rights to a dry winter cave, an elder’s remembered pass through the peaks, or a dream of warm southern rivers.
 
-### Voice and Custodian moves
+### Voice and Fire-Keeper moves
 
-Keep your sentences short and physical. Wonder lives in a shower of flint sparks and the sudden stillness right before a whiteout.
+Keep your sentences short and physical. Let wonder come from a shower of flint sparks, or the dead hush before a whiteout.
 
 > *The aurora danced, green spears across an ink sky, mocking our flint.*
 
@@ -175,7 +177,7 @@ When the valley pushes back:
 - ancestors demand red ochre at the stone cairn,
 - the mammoth herd swings away from the pass.
 
-> *Guard the coals, Shaman. The winter is long and the wind carries new voices.*
+> *Guard the coals, Fire-Keeper. The winter is long and the wind carries new voices.*
 
 ---
 
@@ -201,7 +203,7 @@ Ochre pouch (ritual mark), sinew cord.
 *Lanky, sharp-eared keeper of the clan hearth who reads incoming storms in her aching joints hours before the sky turns grey, and keeps a scrap of woven southern cloth tucked inside her tunic.*<br>
 Creation: standard budget (6 build points).<br>
 MGT 6 | FLT 8 | CUN 12 | SPR 14 | INS 11/11 | STM 3/3<br>
-Ritual *Ember Dream*: when a rite’s outcome is uncertain, Test Spirit; on failure, mark +1 Shadow.<br>
+Ritual *Ember Dream*: when a rite’s outcome is uncertain, test Spirit; on failure, mark +1 Shadow.<br>
 Senses weather shifts hours ahead; Disadvantage when forced into raw melee.<br>
 Carved bone flute (Advantage when calming beasts), fire-bow drill, herb bundle, scrap of strange cloth from southern strangers.
 
