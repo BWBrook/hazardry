@@ -3,13 +3,13 @@
 
 ![](../assets/covers/ss_logo_iron_and_ruin.png){.wrap-right width=2in}
 
-*Grim sword-and-sorcery in the spirit of pulp adventure.*
+*Pulp sword-and-sorcery of bronze citadels, blood-stained altars, and treacherous magic.*
 
-Use this skin with the Hazardry core rules. The core governs everything else.
+Layer this skin atop the *Hazardry* core rules; anything unstated here follows the core book.
 
-Iron & Ruin is for tales of iron and ash: barbarian courage, decadent cities, and sorcery that always exacts a price. Heroes can defy fate, but the gods, the cults, and the old powers keep ledgers.
+*Iron & Ruin* is built for tales of fierce outlanders, crumbling river kingdoms, jewel-eyed idols, and sorcery that always demands a toll. Heroes carve their own fate with steel and nerve, yet the dead gods, serpent cults, and things beneath the ziggurat, mark debts.
 
-Suggested creation tone: pulp (12 build points).
+Suggested creation tone: **pulp (12 build points)**.
 
 ---
 
@@ -19,165 +19,165 @@ Suggested creation tone: pulp (12 build points).
 
 | Core slot | Iron & Ruin label | Covers |
 |--|---|------|
-| Might | **Brawn (BRN)** | raw strength, ferocity, melee power |
-| Reflex | **Agility (AGI)** | speed, balance, tumbling |
-| Intellect | **Cunning (CUN)** | stealth, guile, precision |
-| Empathy | **Will (WIL)** | grit against fear, mental steel, sorcery control |
-| Luck | **Fortune (FOR)** | whim of the gods, and the token pool |
+| Might | **Brawn (BRN)** | raw strength, ferocity, crushing blows, feats of stamina |
+| Reflex | **Agility (AGI)** | footwork, leaping balconies, dodging blades, archery |
+| Intellect | **Cunning (CUN)** | skulking in shadows, picking locks, dirty tricks, sharp eyes |
+| Empathy | **Will (WIL)** | steel nerves, resisting terror, commanding cutthroats, controlling sorcery |
+| Luck | **Fortune (FOR)** | whim of the gods, reckless escapes, and the spendable Luck pool |
 
 ### Fortune (Luck)
 
-Tokens are wolf-tooth talismans, spent exactly as Luck tokens.
+Your tokens are drilled wolf-teeth strung on leather, spent just as Luck tokens to nudge dice 1 point per tooth.
 
-When the Custodian calls for pure chance, they say: **"Test your Fortune."** Roll under your current tokens.
+When fate alone decides whether the ceiling beam holds or the viper strikes first, the Custodian calls out: **“Test your Fortune!”** Roll under your current wolf-teeth.
 
-A rest by a safe hearth restores 1 token, and a milestone refills them; priestly blessings or stolen relics may restore more.
+A night beside a warm tavern hearth restores 1 token, and a milestone refills your pouch. Stolen temple amulets or a desperate blessing from a road-shrine may restore more.
 
-**Rules reminder:** a natural 1 always succeeds and a natural 20 always fails, whatever the target; neither can be nudged.
+**Core reminder:** natural 1s always succeed and natural 20s always fail; neither can be nudged.
 
 ### Weapons and edge
 
 | Weapon | Edge |
 |---|--|
-| Fist, cudgel | 0 |
-| Broadsword, war-axe, short bow | +1 |
-| Greatsword, long bow, sorcerous bolt | +2 |
+| Bare fist, blackjack, tavern stool | 0 |
+| Broadsword, bearded war-axe, horn bow | +1 |
+| Greatsword, heavy longbow, sorcerous bolt | +2 |
 
-Fists and cudgels are usually non-lethal: at 0 Stamina the target is out cold, unless you choose otherwise or the fiction demands worse.
+Fists and cudgels deal subdual harm by default: at 0 Stamina the victim drops out cold unless you declare lethal intent or the scene dictates worse.
 
 ### Armour and soak
 
 | Protection | Soak |
 |---|--|
-| Leather jerkin | 1 |
-| Ring mail / hide coat | 2 |
-| Steel plate & shield | 3 |
+| Boiled leather jerkin | 1 |
+| Ring mail or heavy hide coat | 2 |
+| Bronze-ribbed plate & shield | 3 |
 
-Damage is **1 + edge + 1 per full 5 points of margin - soak**, minimum 1; a natural 1 ignores soak and adds +1.
+Winning hits deal **1 + edge + 1 per full 5 points of margin - soak** (minimum 1); a natural 1 cuts straight past soak and adds +1.
 
 ### Recovery
 
-A draught of wine by the fire restores 1 Stamina after a calm scene; a full bed and ministrations restore 2 instead, up to your maximum. Severe wounds need a healer's skill, potent herbs, or time.
+A cup of sour wine beside a safe fire restores 1 Stamina; a proper bed, clean linen, and skilled hands restore 2 instead, up to your maximum. Deep sword-wounds demand a physicker’s stitches, rare steppe herbs, or weeks out of the saddle.
 
-### Equipment and burden
+### Burden and coin
 
-A character may carry up to six substantial items: armour, weapons, bundles, or large tools. More gives Disadvantage on Agility tests. Trinkets and small gear ride in pouches outside that limit.
+Carry up to six substantial items (weapons, armour, heavy loot sacks, grappling iron); hauling more gives Disadvantage on Agility tests. Rings, gems, and small phials ride free in belt pouches.
 
-Coin is an inconvenient necessity; carry too much, and brigands will smell it.
+Use core **Wealth** (*Coin*). Flashing Wealth 3 or higher in a decadent bazaar or thieves’ quarter draws cutthroats, sly tax-collectors, and greedy captains straight to your door.
 
 ### Sorcery
 
-Steel is trustworthy; spells are treacherous. Any feat is possible in theory, but risk scales brutally.
+Steel is dependable; spells are treacherous. Almost any dark marvel can be attempted, yet the cost climbs fast.
 
 | Tier | Example intent | Roll | Cost on success | Cost on failure |
 |--|-----|-----|-----|-----|
-| Whisper | Spark a torch, seal a minor wound, chill wine | Test WIL; you may spend Fortune to nudge | None | Fizzles (no Doom) |
-| Weave | Hurl a flame bolt, cloud a guard's mind, walk unseen a heartbeat | Test WIL; you may spend Fortune to nudge | Spend 1 Fortune token or lose 1 Stamina | +1 Doom |
-| Wrack | Shatter iron gates, summon a shadow hound, freeze a river ford | Test WIL (no Fortune nudges) | +1 Doom, even on success | +2 Doom and a backlash (the Custodian chooses or rolls) |
-| Wyrd | Rewrite the memory of a city, call a storm-god's spear | Pay +3 Doom, then test WIL (no Fortune nudges); a natural 1 is legend | The tale echoes for ages | The Custodian's worst, and an immediate backlash |
+| **Whisper** | Strike a flame, knit a shallow cut, embitter a cup of mead | Test WIL; may nudge with Fortune | None | Fizzles harmlessly (no Doom) |
+| **Weave** | Hurl a lance of fire, fog a guard’s mind, step unseen for a heartbeat | Test WIL; may nudge with Fortune | Spend 1 Fortune token or lose 1 Stamina | +1 Doom |
+| **Wrack** | Rend an iron gate, summon forth a shadow hound, freeze a river ford | Test WIL (no Fortune nudges) | +1 Doom, even on success | +2 Doom and a backlash (Custodian rolls or picks) |
+| **Wyrd** | Erase a city’s memory, call down a storm-god’s spear | Mark +3 Doom upfront, then test WIL (no Fortune nudges); natural 1 is legend | The feat echoes across an age | The Custodian’s worst, plus an immediate backlash |
 
 #### Backlash table (d6)
 
 | d6 | Backlash |
 |-|--------|
-|1| Flesh withers (lose 1 Stamina) |
-|2| Possessed by a minor demon for one scene |
-|3| Blind for a day; a third eye opens at night (Advantage on sorcery) |
-|4| Doom spills over: mark +1 more Doom |
-|5| Eldritch mark: foes sense you; Disadvantage on stealth until purged |
-|6| Roll twice and apply both. |
+| 1 | Flesh withers: lose 1 Stamina. |
+| 2 | Possessed by a spiteful minor demon for one scene. |
+| 3 | Blinded for a full day; by night a pale third eye opens (Advantage on sorcery). |
+| 4 | Doom spills over: mark +1 additional Doom. |
+| 5 | Eldritch stench: beasts and foes scent you; Disadvantage on stealth until purged. |
+| 6 | Roll twice and apply both. |
 
 \clearpage
 
-#### Casting steps
+#### Casting sequence
 
 ![](../assets/art/ss_iron_ruin_sorcery_tiers.png){.margin-right width=1.5in}
 
-1. Declare the effect and its tier.
-2. Note the current Doom: its step penalties apply to this casting.
-3. Pay any upfront cost (Wyrd's +3 Doom), then test WIL. You may nudge a Whisper or a Weave with Fortune, never a Wrack or a Wyrd.
-4. Apply the tier's cost for success or failure, including any backlash, and narrate the fallout.
-5. If the casting took Doom to 5 or more, resolve one crisis after the action, then reset Doom to 0 with nothing carried over. The tier's backlash still applies separately.
+1. Name the desired marvel and agree its tier.
+2. Check the current Doom track: any active step penalties apply to this cast.
+3. Pay any upfront price (Wyrd’s +3 Doom), then test **WIL**. Fortune may nudge a Whisper or Weave, never a Wrack or Wyrd.
+4. Pay the tier’s success or failure cost, including any backlash, and describe the fallout.
+5. If the cast pushed Doom to 5 or higher, resolve one Doom crisis after the spell finishes, then reset Doom to 0 with nothing carried over. Any spell backlash still strikes separately.
 
-**Rules of thumb**
+**Quick feel for the tiers:**
 
-- **Whisper:** cantrips; costs nothing but time.
-- **Weave:** combat tricks; Fortune or blood can power them.
-- **Wrack:** story shakers; even success scars the soul.
-- **Wyrd:** campaign-level sorcery; Doom will bite and history will buckle.
+- **Whisper:** hedge tricks; costs nothing save breath and time.
+- **Weave:** battle magic; Fortune or your own blood pays the toll.
+- **Wrack:** story-shakers; even victory scorches the caster.
+- **Wyrd:** kingdom-breakers; Doom collects in full and history cracks.
 
-A natural 1 ignores soak, as on any attack, and lands with double the narrative punch. A natural 20 fails, as always, and the Custodian may add +1 Doom if it fits the bargain.
+A natural 1 ignores armour soak as usual and lands with double narrative force. A natural 20 fails outright, and the Custodian may add +1 Doom if the bargain turned foul.
 
-_Sorcery is a bargain with things that do not love you._
+*Sorcery is a bargain with things that exact harsh tolls. Spend Doom like stolen coin, yet remember the collector always knocks before dawn.*
 
 ### Doom track (Pressure)
 
 ![](../assets/art/ss_iron_ruin_doom_sigils.png){.margin-left width=1.5in}
 
-Doom is the Pressure track for this skin: the shadow of magic and the debt of the unseen. The sorcery table says exactly when it rises.
+Doom tracks the rot of dark magic and the attention of old powers. The whole party shares one 0–5 fuse; at 5, disaster breaks and Doom resets to 0.
 
 | Step | Portent | Custodian twist |
 |-|---|-----|
 | 0 | Calm | None |
 | 1 | Whispers | Cosmetic omens |
 | 2 | Blood sigils | Minor Disadvantage |
-| 3 | Mind tremor | NPC fear; rituals cost +1 Fortune token |
-| 4 | Veil thins | Environment warps; sorcery backlash deals +1 damage |
+| 3 | Mind tremor | NPCs grow fearful; rituals cost +1 Fortune token |
+| 4 | Veil thins | The room warps; sorcery backlash deals +1 extra damage |
 | 5 **Crisis** | Possession / Withering | Trigger a Doom crisis, then reset Doom to **0** |
 
-Purge Doom through a cleric's rite, a sacrificial pyre, or a grim personal cost.
+Clear Doom through a temple purification, a sacrificial pyre, burning a prized relic, or enduring a harsh personal penance.
 
 #### Doom crisis (d6)
 
-|d6| Crisis |
+| d6 | Crisis |
 |-|------|
-| 1 | Demon grip: lose control for one scene. |
-| 2 | Soul scar: lose 1 Stamina; gain an eerie stigma. |
-| 3 | Eldritch eruption: area damage. |
-| 4 | Mind shatter: Disadvantage on the key roll of the next perilous beat, chosen by the Custodian. |
-| 5 | Curse brand: foes scent you across leagues. |
-| 6 | Roll twice and stack the results. |
+| 1 | Demon grip: lose control of your body for one scene. |
+| 2 | Soul scar: lose 1 Stamina and take an unsettling physical mark. |
+| 3 | Eldritch eruption: dark force blasts everyone nearby. |
+| 4 | Mind shatter: Disadvantage on the key roll of the next perilous scene, chosen by the Custodian. |
+| 5 | Curse brand: cultists and hounds scent you across leagues. |
+| 6 | Roll twice and apply both. |
 
 ### Heroic Act (once per session)
 
-Declare a cinematic stunt: kick a foe from the battlements, snap a chain, cut a rope bridge at the right moment. Pay 1 Fortune token and gain Advantage on the roll. If you succeed, either add +1 edge to the harm or inflict a simple status: disarmed, stunned, or driven back.
+Call out a brazen pulp stunt: boot a warlord off the parapet, hack through a chandelier chain, cleave a rope bridge at the last stride. Spend **1 Fortune token** when you declare it and roll with Advantage. On a win, either add **+1 edge** to your damage or inflict a clear setback: disarmed, staggered, or hurled back.
 
 \clearpage
 
-## Chronicler's Touchstone (Custodian-facing rules)
+## Chronicler’s Touchstone (Custodian-facing rules)
 
-### Voice
+### Pulp voice
 
 ![](../assets/art/ss_iron_ruin_idol.png){.wrap-right width=2in}
 
-Use terse, muscular prose: short sentences, vivid verbs, few adjectives. Work through physical sensation: iron, sweat, blood, stone. Violence is sudden. Sorcery is foul and wondrous, as much curse as gift. Civilisation is decadent, but heroes still carve fate with their hands, and their deeds show who they are. Lift the register only for foreboding or grandeur, and use archaic diction sparingly ("eldritch", "abysmal", "thews").
+Narrate lean, muscular sentences built from sweat, iron, torch-smoke, and wet stone. Violence arrives in a heartbeat and ends in broken teeth or spilled gold. Sorcery is hideous and awe-inspiring at the same moment, as much curse as weapon. Cities decay under gilded satraps, yet free blades still take what they dare. Save high archaic words (*eldritch*, *charnel*, *thews*) for the rare moment a temple door swings wide or a dark pit yawns open.
 
-**Frame a beat:**
+**Sample opening:**
 
-> The idol's eyes are rubies. The chamber reeks of old incense and newer blood. Somewhere beyond the lintel, a priest begins to chant your name.
+> The idol’s eyes are pigeon-blood rubies. The vault reeks of stale myrrh and warm copper. Out beyond the bronze lintel, a temple priest begins chanting your name.
 
-### Pacing
+### Running the pace
 
-Keep rolls sparse. Heroes should triumph more than they fail, yet peril must feel real. Use Advantage to reward cunning gambits and Disadvantage to punish hubris. When in doubt, cut to action, raise a question, or unveil a terrible wonder.
+Keep the dice moving fast and sparse. Let heroes look fierce more often than they stumble, while keeping real peril one missed dodge away. Hand out Advantage for bold, dirty gambits and Disadvantage for blind arrogance or feeble cowardice. Whenever a tavern scene drags, kick the door off its hinges, spring a rival thief, or reveal something priceless and cursed.
 
-Offer Fortune when failure is within range, and remind players that tokens can also deepen a winning margin to shred armour. Fortune is precious: grant extra recovery rarely, so its last flickers feel desperate. Hand out Doom sparingly, then make its consequences unforgettable.
+Offer Fortune nudges whenever a roll lands within reach, and remind fighters that post-hit Fortune turns a glancing slash into a rib-breaker through ring mail. Keep Fortune recovery scarce so the last two wolf-teeth feel desperate. Hand out Doom only when it is earned or duly exacted, then make every crisis unforgettable.
 
-In this genre, fate collects: scars, debts, curses, and grudges accumulate. Failure changes the world and keeps the story moving. Reserve death for closing an arc or opening a darker one; otherwise, maim, curse, or impoverish.
+Defeat here does not always mean a shallow grave: it means galley oars, salt-mines, a brand on the brow, a blood-oath owed to a corrupt wazir, or waking penniless in a gutter. Save death for the close of an adventure, or the birth of a darker grudge.
 
-If it helps you keep track, label scenes by locale (Tomb A1, Bazaar B3).
+If a city crawl sprawls, tag scenes by locale (`Tomb A1`, `Bazaar B3`) on your index card.
 
 ### Milestones and moves
 
-Milestones come at the usual pace, every 3-4 perilous beats. Let them land on a climactic victory, a perilous journey survived, or a legendary secret unearthed, and make the boons tangible: an enchanted blade, a scar that cows peasants, the trust of a desert tribe.
+Award milestones every 3–4 perilous or significant scenes: after looting a serpent vault, breaking a slaver’s galley, or surviving a desert crossing. Keep boons concrete: a star-metal dagger, a scar that checks tavern brawlers, or a nomad chieftain’s brass signet.
 
-Reliable Custodian moves:
+When the city or the wilds strike back:
 
-- cultists advance,
-- storm blackens the sky,
-- a bridge rots beneath booted feet,
-- blood stains the moon,
-- a hard bargain is offered,
-- coin buys betrayal.
+- crimson-robed cultists block the alley,
+- a black squall tears across the harbour,
+- rotten bridge planks crack under booted feet,
+- the moon rises the colour of old blood,
+- a treacherous vizier dangles a sack of gold,
+- a hired guide sells your camp to brigands.
 
 \clearpage
 
@@ -187,7 +187,7 @@ Reliable Custodian moves:
 
 ![](../assets/art/ss_iron_ruin_tragan.png){.wrap-left width=1in}
 
-*A northern barbarian too stubborn to die.*<br>
+*Scarred northern sellsword with three broken noses, a wolfish grin, and no patience for priests or locked doors; drinks his pay dry before the dried blood has flaked off his boots.*<br>
 Creation: pulp budget (12 build points; used 12)<br>
 BRN 16 | AGI 11 | CUN 6 | WIL 10 | FOR 8/8 | STM 7/7<br>
 Heavy axe +1, tattered mail (soak 1), notched shield (once per combat: Advantage when ramming).
@@ -196,12 +196,12 @@ Heavy axe +1, tattered mail (soak 1), notched shield (once per combat: Advantage
 
 ![](../assets/art/ss_iron_ruin_yara.png){.wrap-left width=1in}
 
-*Raven-haired mystic with forbidden sigils inked into her flesh.*<br>
+*Cold-eyed former temple scribe driven out of the river citadels with forbidden sigils still inked along her ribs; knows precisely what the dark powers charge, and pays anyway when her back presses against a wall.*<br>
 Creation: pulp budget (12 build points; used 12)<br>
 BRN 6 | AGI 9 | CUN 15 | WIL 14 | FOR 10/10 | STM 4/4<br>
 *Whispering Flame* (Weave: test WIL; on a success, spend 1 Fortune token or lose 1 Stamina; on a failure, +1 Doom).<br>
-Ritual dagger (brandish: on an opponent's failed WIL test, they take Disadvantage for 1 turn), scrolls, incense bundle.
+Ritual dagger (brandish: on an opponent’s failed WIL test, they take Disadvantage for 1 turn), scrolls, incense bundle.
 
 ---
 
-> *Track Fortune spent, Stamina lost, Doom gained.*
+> *Steel buys today; sorcery mortgages tomorrow.*
